@@ -1,6 +1,8 @@
 {
   "rewrites": [
     { "source": "/briefing", "destination": "https://questionario-rebranding.vercel.app/" },
-    { "source": "/briefing/nascimento", "destination": "https://questionario-rebranding.vercel.app/nascimento.html" }
+    { "source": "/briefing/nascimento", "destination": "https://questionario-rebranding.vercel.app/nascimento.html" },
+    { "source": "/gtec-uniformes", "destination": "https://gtec-uniformes-previa.vercel.app/" },
+    { "source": "/gtec-uniformes/:path*", "destination": "https://gtec-uniformes-previa.vercel.app/:path*" }
   ]
 }
