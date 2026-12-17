@@ -3,6 +3,8 @@
     { "source": "/briefing", "destination": "https://questionario-rebranding.vercel.app/" },
     { "source": "/briefing/nascimento", "destination": "https://questionario-rebranding.vercel.app/nascimento.html" },
     { "source": "/gtec-uniformes", "destination": "https://gtec-uniformes-previa.vercel.app/" },
-    { "source": "/gtec-uniformes/:path*", "destination": "https://gtec-uniformes-previa.vercel.app/:path*" }
+    { "source": "/gtec-uniformes/:path*", "destination": "https://gtec-uniformes-previa.vercel.app/:path*" },
+    { "source": "/fress-plataforma", "destination": "https://plataforma-fress-previa.vercel.app/" },
+    { "source": "/fress-plataforma/:path*", "destination": "https://plataforma-fress-previa.vercel.app/:path*" }
   ]
 }
