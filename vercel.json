@@ -5,6 +5,8 @@
     { "source": "/gtec-uniformes", "destination": "https://gtec-uniformes-previa.vercel.app/" },
     { "source": "/gtec-uniformes/:path*", "destination": "https://gtec-uniformes-previa.vercel.app/:path*" },
     { "source": "/fress-plataforma", "destination": "https://plataforma-fress-previa.vercel.app/" },
-    { "source": "/fress-plataforma/:path*", "destination": "https://plataforma-fress-previa.vercel.app/:path*" }
+    { "source": "/fress-plataforma/:path*", "destination": "https://plataforma-fress-previa.vercel.app/:path*" },
+    { "source": "/txc-plano-conteudo", "destination": "https://txc-plano-conteudo-previa.vercel.app/" },
+    { "source": "/txc-plano-conteudo/:path*", "destination": "https://txc-plano-conteudo-previa.vercel.app/:path*" }
   ]
 }
