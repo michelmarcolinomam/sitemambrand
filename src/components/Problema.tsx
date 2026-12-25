@@ -22,16 +22,20 @@ export function Problema() {
       <div className="mx-auto grid max-w-[1400px] gap-16 md:grid-cols-12 md:gap-12">
         <FadeIn className="md:col-span-5">
           <SectionKicker number="02" label="Os sinais" />
-          <h2 className="mt-10 font-display text-[clamp(2rem,4.5vw,4rem)] font-semibold leading-[1.02] tracking-[-0.03em]">
-            O gap aparece{" "}
-            <span className="block font-light italic text-mint-ink">em três sinais.</span>
+          <h2 className="mt-10 font-display text-[clamp(2.5rem,5.5vw,5rem)] font-semibold leading-[1] tracking-[-0.035em]">
+            Brand Gap
           </h2>
+          <p className="mt-6 max-w-[22ch] text-balance font-display text-[clamp(1.5rem,2.4vw,2.25rem)] font-light italic leading-[1.15] tracking-[-0.02em] text-mint-ink">
+            20 anos de trajetória compilados em um diagnóstico de máxima
+            inteligência de mercado.
+          </p>
         </FadeIn>
 
         <FadeIn delay={0.1} className="md:col-span-6 md:col-start-7">
           <p className="text-lg leading-relaxed text-muted-foreground md:text-xl">
             Quando existe distância entre o que você acha que sua marca é e o
-            que o cliente entende sobre ela, o negócio sente no dia a dia.
+            que o cliente entende sobre ela, o negócio sente no dia a dia. Ela
+            aparece em três sinais:
           </p>
           <ul className="mt-12 divide-y divide-border border-y border-border">
             {sinais.map((s, i) => (
