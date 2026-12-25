@@ -15,7 +15,7 @@ export function Observando() {
           <FadeIn delay={0.05}>
             <h2 className="font-display text-[clamp(2rem,4vw,3.5rem)] font-semibold leading-[1.05] tracking-[-0.03em]">
               Mais de uma década acompanhando organizações em todos os estágios
-              de crescimento ensina algo que metodologia nenhuma substitui:{" "}
+              de crescimento ensina algo que teoria nenhuma substitui:{" "}
               <span className="font-light italic text-foreground/55">
                 perspectiva.
               </span>
