@@ -300,7 +300,8 @@ proposta aprovada antes do código (prévia: https://mam-hero-previa.vercel.app)
   Repertório ficam SEM número/kicker; a numeração visível começa no 04 (Ciclo). Título do Repertório
   passou de "Decisões que viraram forma." para **"Alguns projetos em destaque."** (ditado por ele).
   **Ordem atual (25/12):** Hero · Brand Gap · Repertório · **04 Serviços** (subiu) · 05 Ciclo de Marca ·
-  06 Observando · 07 Histórias · 08 Contato.
+  06 Observando · 07 Histórias · 08 Contato. Serviços também ficou SEM a linha "04 — Como ajudamos"
+  (ele mandou tirar): a numeração visível começa no 05 (Ciclo).
 
 ## Rótulos e Embalagens — `/rotulos-e-embalagens` + `/admin/galeria`
 
