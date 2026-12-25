@@ -318,7 +318,9 @@ proposta aprovada antes do código (prévia: https://mam-hero-previa.vercel.app)
   `Observando.tsx`). ⚠️ NÃO subir a home com a moldura vazia: ou o Michel manda o vídeo (salvar em
   `public/videos/` e apontar `VIDEO_SRC`), ou esconder a moldura antes do deploy.
   A linha "05 — 13 anos observando marcas" também saiu (pedido dele). Linhas numeradas que restam na home:
-  06 Ciclo · 07 Histórias · 08 Contato.
+  06 Ciclo · 07 Histórias · 08 Contato. Fundo dessa seção passou de menta para o cinza claro `#f5f5f5`
+  (o mesmo do Brand Gap); título com "teoria" no lugar de "metodologia"; os dois parágrafos reescritos na voz
+  de quem participou dos projetos ("Ajudamos… reorganizamos… trabalhamos ao lado… participamos").
 
 ## Rótulos e Embalagens — `/rotulos-e-embalagens` + `/admin/galeria`
 

@@ -9,7 +9,7 @@ const VIDEO_POSTER: string | undefined = undefined;
 
 export function Observando() {
   return (
-    <section className="border-t border-border bg-mint px-6 py-28 md:px-10 md:py-44">
+    <section className="border-t border-border bg-[#f5f5f5] px-6 py-28 md:px-10 md:py-44">
       <div className="mx-auto grid max-w-[1400px] gap-16 md:grid-cols-12 md:items-center md:gap-12">
         <div className="md:col-span-7">
           <FadeIn delay={0.05}>
