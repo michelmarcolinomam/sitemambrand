@@ -313,6 +313,10 @@ proposta aprovada antes do código (prévia: https://mam-hero-previa.vercel.app)
   **Ordem atual (25/12, última):** Hero · Brand Gap · Projetos em destaque · Serviços · **05 Observando** (subiu)
   · 06 Ciclo de Marca · 07 Histórias · 08 Contato. Em "13 anos observando marcas" o bloco das três frases entre aspas
   (01–03, inclusive "Marca não é o que a empresa diz que é…", que repetia o hero) foi REMOVIDO a pedido dele.
+  **Espaço para VÍDEO vertical (1080×1920, 9:16)** em "13 anos observando marcas": texto à esquerda, moldura do
+  vídeo à direita (no celular, abaixo do texto). Hoje é só a moldura reservada (`VIDEO_SRC = null` em
+  `Observando.tsx`). ⚠️ NÃO subir a home com a moldura vazia: ou o Michel manda o vídeo (salvar em
+  `public/videos/` e apontar `VIDEO_SRC`), ou esconder a moldura antes do deploy.
 
 ## Rótulos e Embalagens — `/rotulos-e-embalagens` + `/admin/galeria`
 
