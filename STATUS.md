@@ -305,7 +305,8 @@ proposta aprovada antes do código (prévia: https://mam-hero-previa.vercel.app)
   Carrossel "Alguns projetos em destaque": as SETAS saíram de baixo e foram para as laterais da imagem, no meio
   da altura, centradas na borda do projeto em foco (no celular, por dentro da imagem). O contador "01 / 06" também
   saiu (ele mandou remover); abaixo do carrossel ficou só um respiro. A linha fina entre o carrossel e
-  a seção de Serviços (o `border-t` de `Services.tsx`) também saiu, a pedido dele.
+  a seção de Serviços (o `border-t` de `Services.tsx`) também saiu, a pedido dele. Ao lado do título
+  "Alguns projetos em destaque." entrou o link **"Mais projetos →"**, que leva para `/branding` (pedido dele).
 
 ## Rótulos e Embalagens — `/rotulos-e-embalagens` + `/admin/galeria`
 

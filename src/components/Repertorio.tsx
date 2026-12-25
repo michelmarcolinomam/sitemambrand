@@ -1,5 +1,6 @@
 import { useCallback } from "react";
 import useEmblaCarousel from "embla-carousel-react";
+import { Link } from "@tanstack/react-router";
 import { ArrowLeft, ArrowRight } from "lucide-react";
 import { FadeIn } from "./FadeIn";
 import img01 from "@/assets/repertorio/01.jpg";
@@ -32,11 +33,18 @@ export function Repertorio() {
   return (
     <section id="repertorio" className="border-t border-border bg-background">
       <div className="mx-auto max-w-[1400px] px-6 pt-28 pb-12 md:px-10 md:pt-44 md:pb-20">
-        <FadeIn>
+        <FadeIn className="flex flex-col gap-8 md:flex-row md:items-end md:justify-between md:gap-12">
           <h2 className="max-w-[20ch] font-display text-[clamp(2.25rem,5vw,4.5rem)] font-semibold leading-[1.02] tracking-[-0.02em]">
             Alguns projetos{" "}
-            <span className="font-light italic text-mint-ink">em destaque.</span>
+            <span className="block font-light italic text-mint-ink md:inline">em destaque.</span>
           </h2>
+          <Link
+            to="/branding"
+            className="group inline-flex shrink-0 items-center gap-3 self-start text-sm font-medium text-foreground md:self-auto md:pb-3"
+          >
+            <span className="border-b border-foreground pb-1">Mais projetos</span>
+            <span aria-hidden className="transition-transform group-hover:translate-x-1">→</span>
+          </Link>
         </FadeIn>
       </div>
 
