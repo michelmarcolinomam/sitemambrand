@@ -329,7 +329,8 @@ proposta aprovada antes do código (prévia: https://mam-hero-previa.vercel.app)
   **Menu aberto (hambúrguer) alinhado à home nova:** botão "Agendar Diagnóstico" → "Fale com a gente";
   atalhos "Sinais" → "Brand Gap" e "Repertório" → "Projetos" (menu e rodapé); rótulos pequenos (Serviços,
   Navegar, Nesta página, Contato, Menu, Fechar) saíram da fonte mono e foram para a sans, como ele prefere.
-  Em aberto: se "Brand Gap" entra na lista de Serviços do menu (ainda não tem página).
+  **"Brand Gap" entrou como 1º item da lista de Serviços do menu aberto** (pedido dele); sem página ainda,
+  leva à seção dele na home (`#problema`) — trocar pelo endereço da LP quando ela for publicada.
 
 ## Rótulos e Embalagens — `/rotulos-e-embalagens` + `/admin/galeria`
 

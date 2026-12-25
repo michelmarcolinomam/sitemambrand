@@ -16,7 +16,10 @@ const primaryNav: PageItem[] = [
 ];
 
 // Menu completo (hambúrguer) — vale pro desktop ("o resto") e é a navegação do celular.
-const services: PageItem[] = [
+// O Brand Gap ainda não tem página própria: por enquanto leva à seção dele na home (#problema).
+// Quando a LP do Brand Gap estiver no ar, trocar `hash` por `to`.
+const services: ({ label: string; to: string } | { label: string; hash: string })[] = [
+  { label: "Brand Gap", hash: "problema" },
   { label: "Branding", to: "/branding" },
   { label: "Rebranding", to: "/rebranding" },
   { label: "Ciclo de Marca", to: "/ciclo-de-marca" },
@@ -171,16 +174,28 @@ export function Navbar() {
                 </div>
                 <ul className="mt-5 flex flex-col gap-1.5 md:gap-2">
                   {services.map((s) => (
-                    <li key={s.to}>
-                      <Link
-                        to={s.to}
-                        onClick={close}
-                        className="group block font-display text-[clamp(1.9rem,4.4vw,3.4rem)] font-semibold leading-[1.06] tracking-[-0.02em] text-foreground"
-                      >
-                        <span className="transition-colors group-hover:text-mint-ink group-hover:italic group-hover:font-light">
-                          {s.label}
-                        </span>
-                      </Link>
+                    <li key={s.label}>
+                      {"to" in s ? (
+                        <Link
+                          to={s.to}
+                          onClick={close}
+                          className="group block font-display text-[clamp(1.9rem,4.4vw,3.4rem)] font-semibold leading-[1.06] tracking-[-0.02em] text-foreground"
+                        >
+                          <span className="transition-colors group-hover:text-mint-ink group-hover:italic group-hover:font-light">
+                            {s.label}
+                          </span>
+                        </Link>
+                      ) : (
+                        <button
+                          type="button"
+                          onClick={() => handleAnchor(s.hash)}
+                          className="group block text-left font-display text-[clamp(1.9rem,4.4vw,3.4rem)] font-semibold leading-[1.06] tracking-[-0.02em] text-foreground"
+                        >
+                          <span className="transition-colors group-hover:text-mint-ink group-hover:italic group-hover:font-light">
+                            {s.label}
+                          </span>
+                        </button>
+                      )}
                     </li>
                   ))}
                 </ul>
