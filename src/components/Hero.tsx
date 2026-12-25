@@ -29,7 +29,7 @@ export function Hero() {
               href="#contato"
               className="group mt-10 inline-flex items-center gap-3 text-sm font-medium text-foreground"
             >
-              <span className="border-b border-foreground pb-1">Agendar Diagnóstico</span>
+              <span className="border-b border-foreground pb-1">Fale com a gente</span>
               <span aria-hidden className="transition-transform group-hover:translate-x-1">→</span>
             </a>
           </FadeIn>
