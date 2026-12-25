@@ -331,6 +331,7 @@ proposta aprovada antes do código (prévia: https://mam-hero-previa.vercel.app)
   Navegar, Nesta página, Contato, Menu, Fechar) saíram da fonte mono e foram para a sans, como ele prefere.
   **"Brand Gap" entrou como 1º item da lista de Serviços do menu aberto** (pedido dele); sem página ainda,
   leva à seção dele na home (`#problema`) — trocar pelo endereço da LP quando ela for publicada.
+  O item "Sobre" do menu (barra de cima e menu aberto) passou a se chamar **"A MAM"**; o endereço segue `/sobre`.
 
 ## Rótulos e Embalagens — `/rotulos-e-embalagens` + `/admin/galeria`
 

@@ -7,7 +7,7 @@ type PageItem = { label: string; to: string };
 // Barra do desktop — itens à vista (decisão do Michel, 2026-08).
 // "Estúdio" aponta pro audiovisual; "Rótulos e Embalagens" é página "em breve".
 const primaryNav: PageItem[] = [
-  { label: "Sobre", to: "/sobre" },
+  { label: "A MAM", to: "/sobre" },
   { label: "Branding", to: "/branding" },
   { label: "Rebranding", to: "/rebranding" },
   { label: "Ciclo", to: "/ciclo-de-marca" },
@@ -29,7 +29,7 @@ const services: ({ label: string; to: string } | { label: string; hash: string }
 
 const pages: PageItem[] = [
   { label: "Home", to: "/" },
-  { label: "Sobre", to: "/sobre" },
+  { label: "A MAM", to: "/sobre" },
   { label: "Diário", to: "/diario" },
 ];
 
