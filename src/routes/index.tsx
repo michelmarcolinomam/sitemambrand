@@ -41,10 +41,10 @@ function Index() {
       <main>
         <Hero />
         <Problema />
+        <Repertorio />
         <CicloDeMarca />
         <Services />
         <Observando />
-        <Repertorio />
         <Historias />
         <ContactCTA />
       </main>

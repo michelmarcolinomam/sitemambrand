@@ -294,6 +294,9 @@ proposta aprovada antes do código (prévia: https://mam-hero-previa.vercel.app)
   roteiro em `design/BRIEFING-CRM-WHATSAPP.md`). Seção 02 SEM a linha "02 — Os sinais" (ele mandou tirar).
   Seção "07 — Cases narrados" (`Projetos.tsx`, "Decisões antes de entregáveis") REMOVIDA da home, do menu
   e do rodapé a pedido dele; o arquivo foi apagado (está no histórico do git). "Histórias" segue como 07.
+  **Ordem nova da home (25/12, pedido dele):** Hero · Brand Gap (sem número) · **03 Repertório** (subiu da 06)
+  · 04 Ciclo de Marca · 05 Serviços · 06 Observando · 07 Histórias · 08 Contato. Atalhos do menu e do rodapé
+  na mesma ordem.
 
 ## Rótulos e Embalagens — `/rotulos-e-embalagens` + `/admin/galeria`
 

@@ -32,7 +32,7 @@ export function Services() {
     <section id="servicos" className="border-t border-border px-6 py-28 md:px-10 md:py-44">
       <div className="mx-auto max-w-[1400px]">
         <FadeIn>
-          <SectionKicker number="04" label="Como ajudamos" />
+          <SectionKicker number="05" label="Como ajudamos" />
           <h2 className="mt-10 max-w-[22ch] font-display text-[clamp(2.25rem,5vw,4.5rem)] font-semibold leading-[1.02] tracking-[-0.035em]">
             Quatro frentes,{" "}
             <span className="font-light italic text-mint-ink">uma única lógica:</span>{" "}

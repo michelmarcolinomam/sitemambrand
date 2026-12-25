@@ -12,7 +12,7 @@ export function Observando() {
     <section className="border-t border-border bg-mint px-6 py-28 md:px-10 md:py-44">
       <div className="mx-auto max-w-[900px]">
         <FadeIn>
-          <SectionKicker number="05" label="13 anos observando marcas" />
+          <SectionKicker number="06" label="13 anos observando marcas" />
         </FadeIn>
 
         <FadeIn delay={0.05}>
