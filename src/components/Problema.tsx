@@ -3,18 +3,31 @@ import { SectionKicker } from "./SectionKicker";
 
 const sinais = [
   {
-    title: "Sua equipe de vendas não fecha sem desconto.",
-    text: "A venda perde performance, e a margem fica menor a cada dia.",
+    title: "Baixa performance comercial",
+    text: "Sua equipe de vendas não fecha sem desconto. O cliente compara por preço, e a margem fica cada vez mais apertada.",
   },
   {
-    title: "Seu cliente não lembra de você quando precisa.",
-    text: "Você tem que aparecer o tempo inteiro, porque ele esquece a sua marca com facilidade.",
+    title: "Baixa fidelidade do cliente",
+    text: "Seu cliente não lembra de você quando precisa. Para vender de novo, você tem que aparecer o tempo inteiro e investir cada vez mais para ser lembrado.",
   },
   {
-    title: "Seus bons profissionais não ficam.",
-    text: "Reter uma equipe de qualidade vira um esforço que não termina.",
+    title: "Baixa retenção de talentos",
+    text: "Seus bons profissionais não ficam. Manter uma equipe de qualidade vira um esforço que não termina, e o conhecimento sai junto com quem vai embora.",
   },
 ];
+
+// Destino provisório: trocar para a LP do Brand Gap quando ela estiver no ar.
+function ConhecaBrandGap({ className = "" }: { className?: string }) {
+  return (
+    <a
+      href="#contato"
+      className={`group items-center gap-3 text-sm font-medium text-foreground ${className}`}
+    >
+      <span className="border-b border-foreground pb-1">Conheça o Brand Gap</span>
+      <span aria-hidden className="transition-transform group-hover:translate-x-1">→</span>
+    </a>
+  );
+}
 
 export function Problema() {
   return (
@@ -29,6 +42,8 @@ export function Problema() {
             20 anos de trajetória condensados em um diagnóstico de
             inteligência de mercado.
           </p>
+          {/* No computador o botão fica aqui, abaixo do texto da esquerda. */}
+          <ConhecaBrandGap className="mt-12 hidden md:inline-flex" />
         </FadeIn>
 
         <FadeIn delay={0.1} className="md:col-span-6 md:col-start-7">
@@ -39,7 +54,7 @@ export function Problema() {
           </p>
           <ul className="mt-12 divide-y divide-border border-y border-border">
             {sinais.map((s, i) => (
-              <li key={s.title} className="flex items-baseline gap-6 py-7">
+              <li key={s.title} className="flex items-baseline gap-6 py-8">
                 <span className="text-xs font-medium tabular-nums text-muted-foreground">
                   0{i + 1}
                 </span>
@@ -47,21 +62,15 @@ export function Problema() {
                   <h3 className="font-display text-2xl font-medium leading-snug tracking-[-0.02em] text-foreground md:text-3xl">
                     {s.title}
                   </h3>
-                  <p className="mt-2 max-w-[44ch] text-[15px] leading-relaxed text-muted-foreground">
+                  <p className="mt-3 max-w-[52ch] text-base leading-relaxed text-muted-foreground">
                     {s.text}
                   </p>
                 </div>
               </li>
             ))}
           </ul>
-          {/* Destino provisório: trocar para a LP do Brand Gap quando ela estiver no ar. */}
-          <a
-            href="#contato"
-            className="group mt-10 inline-flex items-center gap-3 text-sm font-medium text-foreground"
-          >
-            <span className="border-b border-foreground pb-1">Conheça o Brand Gap</span>
-            <span aria-hidden className="transition-transform group-hover:translate-x-1">→</span>
-          </a>
+          {/* No celular a coluna da esquerda vem antes da lista; o botão desce para o fim. */}
+          <ConhecaBrandGap className="mt-10 inline-flex md:hidden" />
         </FadeIn>
       </div>
     </section>

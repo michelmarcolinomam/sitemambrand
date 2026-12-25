@@ -280,9 +280,10 @@ proposta aprovada antes do código (prévia: https://mam-hero-previa.vercel.app)
 - [x] **No ar em mambrand.com.br desde 25/12/2026** (commit `066180a`, com o ok do Michel).
 - [ ] **Seção 02 — "Brand Gap"** (25/12): MESMO layout de antes (título à esquerda, lista à direita); só a
   redação mudou. Título **Brand Gap** + frase em itálico "20 anos de trajetória condensados em um
-  diagnóstico de inteligência de mercado." · parágrafo com o resumo do produto · os três sinais em 2ª pessoa
-  (equipe de vendas não fecha sem desconto · cliente não lembra · bons profissionais não ficam) · link
-  **"Conheça o Brand Gap"**, por enquanto apontando para `#contato` — TROCAR para a LP do Brand Gap quando ela
+  diagnóstico de inteligência de mercado." · parágrafo com o resumo do produto · os três sinais com título
+  sintético + texto desdobrado em 2ª pessoa (Baixa performance comercial · Baixa fidelidade do cliente ·
+  Baixa retenção de talentos) · link **"Conheça o Brand Gap"** abaixo do texto da ESQUERDA no computador
+  (no celular desce para o fim da lista), por enquanto apontando para `#contato` — TROCAR para a LP do Brand Gap quando ela
   estiver no ar no site. Commitado localmente; subir com o ok do Michel.
   **Não fazer:** ele recusou com força levar a ponte, o bloco escuro ou qualquer peça visual da LP para a
   home ("aquilo é para dentro da landing page"). Na home o Brand Gap é só texto, no desenho que já existe.
