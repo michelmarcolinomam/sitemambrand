@@ -1,12 +1,6 @@
 import { FadeIn } from "./FadeIn";
 import { SectionKicker } from "./SectionKicker";
 
-const learnings = [
-  "Marca não é o que a empresa diz que é — é o que o mercado entende, decide e repete.",
-  "Crescimento sustentado é consequência de clareza, não de volume de execução.",
-  "Toda marca tem um ciclo. Reconhecer a fase certa é metade da estratégia.",
-];
-
 export function Observando() {
   return (
     <section className="border-t border-border bg-mint px-6 py-28 md:px-10 md:py-44">
@@ -41,20 +35,6 @@ export function Observando() {
           </div>
         </FadeIn>
 
-        <div className="mt-20 space-y-12 border-t border-foreground/15 pt-12 md:mt-28">
-          {learnings.map((q, i) => (
-            <FadeIn key={q} delay={i * 0.05}>
-              <figure className="grid grid-cols-12 gap-4">
-                <span className="col-span-2 font-mono text-xs tabular-nums text-foreground/55 md:col-span-1">
-                  0{i + 1}
-                </span>
-                <blockquote className="col-span-10 font-display text-2xl font-medium leading-snug tracking-[-0.02em] text-foreground md:col-span-11 md:text-3xl">
-                  “{q}”
-                </blockquote>
-              </figure>
-            </FadeIn>
-          ))}
-        </div>
       </div>
     </section>
   );

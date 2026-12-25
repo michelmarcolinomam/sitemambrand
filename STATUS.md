@@ -311,7 +311,8 @@ proposta aprovada antes do código (prévia: https://mam-hero-previa.vercel.app)
   01 Brand Gap (sem página ainda → "Saber mais" vai para `#contato`) · 02 Branding · 03 Rebranding.
   Título passou a "Três frentes, uma única lógica: decidir antes de executar." Os três links dizem "Saber mais".
   **Ordem atual (25/12, última):** Hero · Brand Gap · Projetos em destaque · Serviços · **05 Observando** (subiu)
-  · 06 Ciclo de Marca · 07 Histórias · 08 Contato.
+  · 06 Ciclo de Marca · 07 Histórias · 08 Contato. Em "13 anos observando marcas" o bloco das três frases entre aspas
+  (01–03, inclusive "Marca não é o que a empresa diz que é…", que repetia o hero) foi REMOVIDO a pedido dele.
 
 ## Rótulos e Embalagens — `/rotulos-e-embalagens` + `/admin/galeria`
 
