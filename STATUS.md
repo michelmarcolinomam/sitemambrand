@@ -302,6 +302,8 @@ proposta aprovada antes do código (prévia: https://mam-hero-previa.vercel.app)
   **Ordem atual (25/12):** Hero · Brand Gap · Repertório · **04 Serviços** (subiu) · 05 Ciclo de Marca ·
   06 Observando · 07 Histórias · 08 Contato. Serviços também ficou SEM a linha "04 — Como ajudamos"
   (ele mandou tirar): a numeração visível começa no 05 (Ciclo).
+  Carrossel "Alguns projetos em destaque": as SETAS saíram de baixo e foram para as laterais da imagem, no meio
+  da altura, centradas na borda do projeto em foco (no celular, por dentro da imagem); embaixo ficou só o contador.
 
 ## Rótulos e Embalagens — `/rotulos-e-embalagens` + `/admin/galeria`
 

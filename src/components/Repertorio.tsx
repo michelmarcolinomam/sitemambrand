@@ -98,28 +98,29 @@ export function Repertorio() {
           </div>
         </div>
 
-        {/* Controls */}
-        <div className="mx-auto flex max-w-[1400px] items-center justify-between gap-6 px-6 pt-6 pb-2 md:px-10 md:pt-8">
-          <div className="font-mono text-xs uppercase tracking-[0.22em] text-muted-foreground">
+        {/* Setas nas laterais da imagem, no meio da altura. No computador ficam centradas na borda
+            do projeto em foco (a emenda com o projeto vizinho); no celular, por dentro da imagem. */}
+        <button
+          type="button"
+          onClick={scrollPrev}
+          aria-label="Projeto anterior"
+          className="absolute left-4 top-[35vh] z-10 inline-flex h-11 w-11 -translate-y-1/2 items-center justify-center rounded-full border border-border bg-background text-foreground shadow-sm transition-colors hover:bg-foreground hover:text-background md:left-[calc(5%+1rem)] md:top-[42.5vh] md:h-14 md:w-14 md:-translate-x-1/2"
+        >
+          <ArrowLeft className="h-4 w-4 md:h-5 md:w-5" />
+        </button>
+        <button
+          type="button"
+          onClick={scrollNext}
+          aria-label="Próximo projeto"
+          className="absolute right-4 top-[35vh] z-10 inline-flex h-11 w-11 -translate-y-1/2 items-center justify-center rounded-full border border-border bg-background text-foreground shadow-sm transition-colors hover:bg-foreground hover:text-background md:right-[calc(5%+1rem)] md:top-[42.5vh] md:h-14 md:w-14 md:translate-x-1/2"
+        >
+          <ArrowRight className="h-4 w-4 md:h-5 md:w-5" />
+        </button>
+
+        {/* Contador */}
+        <div className="mx-auto flex max-w-[1400px] items-center gap-6 px-6 pt-6 pb-2 md:px-10 md:pt-8">
+          <div className="text-xs font-medium uppercase tracking-[0.22em] tabular-nums text-muted-foreground">
             {counter}
-          </div>
-          <div className="flex items-center gap-2">
-            <button
-              type="button"
-              onClick={scrollPrev}
-              aria-label="Projeto anterior"
-              className="inline-flex h-11 w-11 items-center justify-center rounded-full border border-border bg-background text-foreground transition-colors hover:bg-foreground hover:text-background"
-            >
-              <ArrowLeft className="h-4 w-4" />
-            </button>
-            <button
-              type="button"
-              onClick={scrollNext}
-              aria-label="Próximo projeto"
-              className="inline-flex h-11 w-11 items-center justify-center rounded-full border border-border bg-background text-foreground transition-colors hover:bg-foreground hover:text-background"
-            >
-              <ArrowRight className="h-4 w-4" />
-            </button>
           </div>
         </div>
       </div>
