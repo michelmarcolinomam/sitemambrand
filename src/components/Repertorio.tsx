@@ -50,8 +50,8 @@ export function Repertorio() {
       <div className="mx-auto max-w-[1400px] px-6 pt-28 pb-12 md:px-10 md:pt-44 md:pb-20">
         <FadeIn>
           <h2 className="max-w-[20ch] font-display text-[clamp(2.25rem,5vw,4.5rem)] font-semibold leading-[1.02] tracking-[-0.02em]">
-            Decisões que viraram{" "}
-            <span className="font-light italic text-mint-ink">forma.</span>
+            Alguns projetos{" "}
+            <span className="font-light italic text-mint-ink">em destaque.</span>
           </h2>
         </FadeIn>
       </div>

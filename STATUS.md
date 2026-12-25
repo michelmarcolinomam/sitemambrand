@@ -297,7 +297,8 @@ proposta aprovada antes do código (prévia: https://mam-hero-previa.vercel.app)
   **Ordem nova da home (25/12, pedido dele):** Hero · Brand Gap (sem número) · **03 Repertório** (subiu da 06)
   · 04 Ciclo de Marca · 05 Serviços · 06 Observando · 07 Histórias · 08 Contato. Atalhos do menu e do rodapé
   na mesma ordem. Depois ele mandou tirar também a linha "03 — Repertório — Seis projetos": Brand Gap e
-  Repertório ficam SEM número/kicker; a numeração visível começa no 04 (Ciclo).
+  Repertório ficam SEM número/kicker; a numeração visível começa no 04 (Ciclo). Título do Repertório
+  passou de "Decisões que viraram forma." para **"Alguns projetos em destaque."** (ditado por ele).
 
 ## Rótulos e Embalagens — `/rotulos-e-embalagens` + `/admin/galeria`
 
