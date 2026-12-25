@@ -1,28 +1,25 @@
 import { Link } from "@tanstack/react-router";
 import { FadeIn } from "./FadeIn";
 
-const services = [
+const services: { number: string; name: string; desc: string; to?: string }[] = [
   {
+    // Sem página própria por enquanto: cai no "Saber mais" (#contato). Quando a LP do Brand Gap
+    // estiver no ar, apontar `to` para ela.
     number: "01",
+    name: "Brand Gap",
+    desc: "Diagnóstico que mede a distância entre a mensagem que a sua marca declara e a que o seu cliente realmente compreende.",
+  },
+  {
+    number: "02",
     name: "Branding",
     desc: "Construção estratégica de marcas — posicionamento, narrativa, identidade e sistema de expressão.",
     to: "/branding",
   },
   {
-    number: "02",
+    number: "03",
     name: "Rebranding",
     desc: "Reposicionamento e evolução de marcas que precisam responder a um novo momento de mercado.",
     to: "/rebranding",
-  },
-  {
-    number: "03",
-    name: "Consulting",
-    desc: "Inteligência estratégica para empresas com equipes internas que precisam de direção e clareza.",
-  },
-  {
-    number: "04",
-    name: "Ciclo de Marca",
-    desc: "Diagnóstico proprietário que identifica o estágio da marca e define os próximos movimentos.",
   },
 ];
 
@@ -32,7 +29,7 @@ export function Services() {
       <div className="mx-auto max-w-[1400px]">
         <FadeIn>
           <h2 className="max-w-[22ch] font-display text-[clamp(2.25rem,5vw,4.5rem)] font-semibold leading-[1.02] tracking-[-0.035em]">
-            Quatro frentes,{" "}
+            Três frentes,{" "}
             <span className="font-light italic text-mint-ink">uma única lógica:</span>{" "}
             decidir antes de executar.
           </h2>

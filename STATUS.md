@@ -307,6 +307,9 @@ proposta aprovada antes do código (prévia: https://mam-hero-previa.vercel.app)
   saiu (ele mandou remover); abaixo do carrossel ficou só um respiro. A linha fina entre o carrossel e
   a seção de Serviços (o `border-t` de `Services.tsx`) também saiu, a pedido dele. Ao lado do título
   "Alguns projetos em destaque." entrou o link **"Mais projetos →"**, que leva para `/branding` (pedido dele).
+  **Serviços (25/12, pedido dele):** saíram "Consulting" e "Ciclo de Marca"; a lista ficou com TRÊS:
+  01 Brand Gap (sem página ainda → "Saber mais" vai para `#contato`) · 02 Branding · 03 Rebranding.
+  Título passou a "Três frentes, uma única lógica: decidir antes de executar."
 
 ## Rótulos e Embalagens — `/rotulos-e-embalagens` + `/admin/galeria`
 
