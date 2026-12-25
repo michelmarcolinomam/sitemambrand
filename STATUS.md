@@ -363,13 +363,15 @@ O Michel mandou subir a proposta 1 como está ("depois eu vou alterando", vai an
   e `landing_url` = /brand-gap. No CRM aparece com a etiqueta "Alinhamento" até os rótulos do gestor serem trocados
   (`components/ComCrm.js`, `lib/comercial.js` em `~/Documents/gestor-mam`).
 - **Medição:** GA4 `G-BSFQ9JTVPQ` e pixel do Meta (os mesmos da LP do diagnóstico); evento `generate_lead` (Google) e
-  `Lead` (Meta) no envio; gclid e UTMs vão junto com o contato. A etiqueta de conversão do Google Ads (`AW-…`) ainda
-  não existe: entra no cabeçalho gerado pelo `para_o_site.py` quando a conta do Ads tiver.
+  `Lead` (Meta) no envio; gclid e UTMs vão junto com o contato. A etiqueta do Google Ads (`AW-18328861802`, o mesmo
+  `ADS_ID` de `src/lib/tracking.ts`) está no cabeçalho desde 25/12, para remarketing; a conversão que otimiza o lance
+  segue sendo o `generate_lead` importado do GA4.
+- **Camada 4:** "Lojistas" virou "Parceiros" na página (25/12, ok do Michel); "Lojistas" era do Paraná Moda Park.
 - **Links do site:** "Conheça o Brand Gap" (home), "Saber mais" do Brand Gap, barra do topo, menu aberto (Serviços)
   e rodapé levam a `/brand-gap` (`<a href>` comum: a LP é servida pelo servidor, fora do roteador).
   O atalho "Brand Gap" da lista de seções da home, no menu aberto, continua indo para a seção da home.
 - **Busca:** título, descrição, canônico e prévia de link próprios; entrada no sitemap.
-- **Pendências:** logo da Liz (ainda em letra) · rótulo "Brand Gap" no gestor · etiqueta de conversão do Google Ads ·
+- **Pendências:** logo da Liz (ainda em letra) · rótulo "Brand Gap" no gestor ·
   a LP de agosto (`/alinhamento`, arquivos soltos de outra sessão, nunca publicada) ficou de fora.
 
 ## Rótulos e Embalagens — `/rotulos-e-embalagens` + `/admin/galeria`
