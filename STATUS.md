@@ -332,8 +332,9 @@ proposta aprovada antes do código (prévia: https://mam-hero-previa.vercel.app)
   **"Brand Gap" entrou como 1º item da lista de Serviços do menu aberto** (pedido dele); sem página ainda,
   leva à seção dele na home (`#problema`) — trocar pelo endereço da LP quando ela for publicada.
   O item "Sobre" do menu (barra de cima e menu aberto) passou a se chamar **"A MAM"**; o endereço segue `/sobre`.
-  **Barra do topo (computador):** A MAM · **Brand Gap** · Branding · Rebranding · Ciclo · Estúdio · Rótulos e
-  Embalagens + hambúrguer. O Brand Gap leva à seção da home (`#problema`) até a LP existir. Cabe em 1024px.
+  **Barra do topo (computador), versão final de 25/12:** A MAM · Brand Gap · Branding · Rebranding + hambúrguer.
+  Ciclo, Estúdio e Rótulos e Embalagens saíram da barra a pedido dele e continuam no menu aberto (Serviços).
+  O Brand Gap leva à seção da home (`#problema`) até a LP existir.
 
 ## Rótulos e Embalagens — `/rotulos-e-embalagens` + `/admin/galeria`
 

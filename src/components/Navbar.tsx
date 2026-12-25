@@ -12,9 +12,6 @@ const primaryNav: ({ label: string; to: string } | { label: string; hash: string
   { label: "Brand Gap", hash: "problema" },
   { label: "Branding", to: "/branding" },
   { label: "Rebranding", to: "/rebranding" },
-  { label: "Ciclo", to: "/ciclo-de-marca" },
-  { label: "Estúdio", to: "/audiovisual" },
-  { label: "Rótulos e Embalagens", to: "/rotulos-e-embalagens" },
 ];
 
 // Menu completo (hambúrguer) — vale pro desktop ("o resto") e é a navegação do celular.
