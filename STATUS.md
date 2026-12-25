@@ -278,16 +278,15 @@ proposta aprovada antes do código (prévia: https://mam-hero-previa.vercel.app)
   "O gap aparece em três sinais": desconto para vender · cliente não lembra · bons profissionais não ficam.
   Item "Tese" virou "Sinais" no menu (Navbar) e no rodapé.
 - [x] **No ar em mambrand.com.br desde 25/12/2026** (commit `066180a`, com o ok do Michel).
-- [ ] **Seção 02 — título "Brand Gap"** (ditado pelo Michel em 25/12): no lugar de "O gap aparece em três
-  sinais", o título é **Brand Gap** e, abaixo, em itálico cinza, "20 anos de trajetória compilados em um
-  diagnóstico de máxima inteligência de mercado." A lista dos três sinais continua à direita.
-  Commitado localmente; subir com o ok dele. Atenção: o hero diz "mais de 13 anos" (a MAM) e aqui
-  "20 anos" (a trajetória do Michel) — ele sabe da diferença, decidir se unifica.
-  Existe também uma proposta com a PONTE do Brand Gap dentro da seção (prévia mam-hero-previa.vercel.app),
-  ainda não vista por ele.
-- [ ] Em aberto: manter/mover/tirar o crédito ao Neumeier; `Observando.tsx` repete a frase do hero
-  ("Marca não é o que a empresa diz que é…") e precisa mudar; `Services.tsx` sem Estúdio e Rótulos;
-  kickers com dois "07" e sem "01"; Repertório/Histórias com clientes fictícios.
+- [ ] **Seção 02 — "Brand Gap"** (25/12): MESMO layout de antes (título à esquerda, lista à direita); só a
+  redação mudou. Título **Brand Gap** + frase em itálico "20 anos de trajetória condensados em um
+  diagnóstico de inteligência de mercado." · parágrafo com o resumo do produto · os três sinais em 2ª pessoa
+  (equipe de vendas não fecha sem desconto · cliente não lembra · bons profissionais não ficam) · link
+  **"Conheça o Brand Gap"**, por enquanto apontando para `#contato` — TROCAR para a LP do Brand Gap quando ela
+  estiver no ar no site. Commitado localmente; subir com o ok do Michel.
+  **Não fazer:** ele recusou com força levar a ponte, o bloco escuro ou qualquer peça visual da LP para a
+  home ("aquilo é para dentro da landing page"). Na home o Brand Gap é só texto, no desenho que já existe.
+  Pendente: hero diz "mais de 13 anos" (a MAM) e a seção "20 anos" (trajetória do Michel).
 
 ## Rótulos e Embalagens — `/rotulos-e-embalagens` + `/admin/galeria`
 

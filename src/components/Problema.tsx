@@ -3,15 +3,15 @@ import { SectionKicker } from "./SectionKicker";
 
 const sinais = [
   {
-    title: "Você precisa dar desconto para vender.",
-    text: "Sem desconto a venda não fecha, e a margem fica cada vez menor.",
+    title: "Sua equipe de vendas não fecha sem desconto.",
+    text: "A venda perde performance, e a margem fica menor a cada dia.",
   },
   {
-    title: "O cliente não lembra de você quando precisa.",
-    text: "Você tem que aparecer o tempo inteiro, porque ele esquece da sua marca com facilidade.",
+    title: "Seu cliente não lembra de você quando precisa.",
+    text: "Você tem que aparecer o tempo inteiro, porque ele esquece a sua marca com facilidade.",
   },
   {
-    title: "Os bons profissionais não ficam.",
+    title: "Seus bons profissionais não ficam.",
     text: "Reter uma equipe de qualidade vira um esforço que não termina.",
   },
 ];
@@ -26,16 +26,16 @@ export function Problema() {
             Brand Gap
           </h2>
           <p className="mt-6 max-w-[22ch] text-balance font-display text-[clamp(1.5rem,2.4vw,2.25rem)] font-light italic leading-[1.15] tracking-[-0.02em] text-mint-ink">
-            20 anos de trajetória compilados em um diagnóstico de máxima
+            20 anos de trajetória condensados em um diagnóstico de
             inteligência de mercado.
           </p>
         </FadeIn>
 
         <FadeIn delay={0.1} className="md:col-span-6 md:col-start-7">
           <p className="text-lg leading-relaxed text-muted-foreground md:text-xl">
-            Quando existe distância entre o que você acha que sua marca é e o
-            que o cliente entende sobre ela, o negócio sente no dia a dia. Ela
-            aparece em três sinais:
+            O Brand Gap mede a distância entre a mensagem que a sua marca
+            declara e a que o seu cliente realmente compreende. Quando essa
+            distância é grande, o negócio sente em três sinais:
           </p>
           <ul className="mt-12 divide-y divide-border border-y border-border">
             {sinais.map((s, i) => (
@@ -54,6 +54,14 @@ export function Problema() {
               </li>
             ))}
           </ul>
+          {/* Destino provisório: trocar para a LP do Brand Gap quando ela estiver no ar. */}
+          <a
+            href="#contato"
+            className="group mt-10 inline-flex items-center gap-3 text-sm font-medium text-foreground"
+          >
+            <span className="border-b border-foreground pb-1">Conheça o Brand Gap</span>
+            <span aria-hidden className="transition-transform group-hover:translate-x-1">→</span>
+          </a>
         </FadeIn>
       </div>
     </section>
