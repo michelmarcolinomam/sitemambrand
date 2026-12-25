@@ -54,7 +54,7 @@ export function Services() {
                     className="col-span-12 inline-flex items-center gap-2 text-sm font-medium text-foreground md:col-span-2 md:justify-end"
                   >
                     <span className="border-b border-foreground/40 pb-0.5 transition-colors group-hover:border-foreground">
-                      Ver serviço
+                      Saber mais
                     </span>
                     <span aria-hidden className="transition-transform group-hover:translate-x-0.5">
                       →
