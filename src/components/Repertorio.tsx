@@ -2,7 +2,6 @@ import { useCallback, useEffect, useState } from "react";
 import useEmblaCarousel from "embla-carousel-react";
 import { ArrowLeft, ArrowRight } from "lucide-react";
 import { FadeIn } from "./FadeIn";
-import { SectionKicker } from "./SectionKicker";
 import img01 from "@/assets/repertorio/01.jpg";
 import img02 from "@/assets/repertorio/02.jpg";
 import img03 from "@/assets/repertorio/03.jpg";
@@ -50,8 +49,7 @@ export function Repertorio() {
     <section id="repertorio" className="border-t border-border bg-background">
       <div className="mx-auto max-w-[1400px] px-6 pt-28 pb-12 md:px-10 md:pt-44 md:pb-20">
         <FadeIn>
-          <SectionKicker number="03" label="Repertório — Seis projetos" />
-          <h2 className="mt-10 max-w-[20ch] font-display text-[clamp(2.25rem,5vw,4.5rem)] font-semibold leading-[1.02] tracking-[-0.02em]">
+          <h2 className="max-w-[20ch] font-display text-[clamp(2.25rem,5vw,4.5rem)] font-semibold leading-[1.02] tracking-[-0.02em]">
             Decisões que viraram{" "}
             <span className="font-light italic text-mint-ink">forma.</span>
           </h2>
