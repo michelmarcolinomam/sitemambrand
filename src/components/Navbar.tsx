@@ -6,8 +6,10 @@ type PageItem = { label: string; to: string };
 
 // Barra do desktop — itens à vista (decisão do Michel, 2026-08).
 // "Estúdio" aponta pro audiovisual; "Rótulos e Embalagens" é página "em breve".
-const primaryNav: PageItem[] = [
+// Brand Gap ainda sem página própria: leva à seção dele na home (#problema). Trocar por `to` quando a LP sair.
+const primaryNav: ({ label: string; to: string } | { label: string; hash: string })[] = [
   { label: "A MAM", to: "/sobre" },
+  { label: "Brand Gap", hash: "problema" },
   { label: "Branding", to: "/branding" },
   { label: "Rebranding", to: "/rebranding" },
   { label: "Ciclo", to: "/ciclo-de-marca" },
@@ -93,17 +95,28 @@ export function Navbar() {
               className="hidden items-center gap-6 lg:flex xl:gap-8"
               aria-label="Navegação principal"
             >
-              {primaryNav.map((item) => (
-                <Link
-                  key={item.to}
-                  to={item.to}
-                  className="border-b border-transparent pb-0.5 text-sm font-medium text-foreground transition-colors hover:border-foreground"
-                  activeProps={{ className: "border-foreground" }}
-                  activeOptions={{ exact: true }}
-                >
-                  {item.label}
-                </Link>
-              ))}
+              {primaryNav.map((item) =>
+                "to" in item ? (
+                  <Link
+                    key={item.label}
+                    to={item.to}
+                    className="border-b border-transparent pb-0.5 text-sm font-medium text-foreground transition-colors hover:border-foreground"
+                    activeProps={{ className: "border-foreground" }}
+                    activeOptions={{ exact: true }}
+                  >
+                    {item.label}
+                  </Link>
+                ) : (
+                  <button
+                    key={item.label}
+                    type="button"
+                    onClick={() => handleAnchor(item.hash)}
+                    className="whitespace-nowrap border-b border-transparent pb-0.5 text-sm font-medium text-foreground transition-colors hover:border-foreground"
+                  >
+                    {item.label}
+                  </button>
+                ),
+              )}
             </nav>
 
             {/* Hambúrguer — sempre presente; abre o menu completo (o resto) */}
