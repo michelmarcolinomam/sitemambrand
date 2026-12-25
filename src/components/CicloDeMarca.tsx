@@ -47,6 +47,14 @@ export function CicloDeMarca() {
               os movimentos estratégicos necessários para o próximo nível de
               crescimento.
             </p>
+            {/* /diagnostico-lead é servida pelo servidor (HTML aprovado), por isso <a> e não <Link>. */}
+            <a
+              href="/diagnostico-lead"
+              className="group mt-8 inline-flex items-center gap-3 text-sm font-medium text-foreground"
+            >
+              <span className="border-b border-foreground pb-1">Faça seu Diagnóstico</span>
+              <span aria-hidden className="transition-transform group-hover:translate-x-1">→</span>
+            </a>
           </FadeIn>
         </div>
 
