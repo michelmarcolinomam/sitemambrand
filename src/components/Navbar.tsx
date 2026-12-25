@@ -31,8 +31,8 @@ const pages: PageItem[] = [
 ];
 
 const anchors: AnchorItem[] = [
-  { label: "Sinais", hash: "problema" },
-  { label: "Repertório", hash: "repertorio" },
+  { label: "Brand Gap", hash: "problema" },
+  { label: "Projetos", hash: "repertorio" },
   { label: "Serviços", hash: "servicos" },
   { label: "Ciclo", hash: "ciclo" },
   { label: "Histórias", hash: "historias" },
@@ -113,7 +113,7 @@ export function Navbar() {
               aria-controls="site-menu"
               className="group inline-flex items-center gap-3 text-sm font-medium text-foreground lg:border-l lg:border-border lg:pl-8"
             >
-              <span className="font-mono text-[11px] uppercase tracking-[0.22em] text-muted-foreground max-sm:sr-only lg:hidden">
+              <span className="text-[11px] font-medium uppercase tracking-[0.22em] text-muted-foreground max-sm:sr-only lg:hidden">
                 Menu
               </span>
               <span className="flex h-10 w-10 flex-col items-center justify-center gap-[5px]">
@@ -153,7 +153,7 @@ export function Navbar() {
                 aria-label="Fechar menu"
                 className="inline-flex items-center gap-3 text-sm font-medium text-foreground"
               >
-                <span className="hidden font-mono text-[11px] uppercase tracking-[0.22em] text-muted-foreground sm:inline">
+                <span className="hidden text-[11px] font-medium uppercase tracking-[0.22em] text-muted-foreground sm:inline">
                   Fechar
                 </span>
                 <span className="relative flex h-10 w-10 items-center justify-center">
@@ -166,7 +166,7 @@ export function Navbar() {
             {/* Content */}
             <div className="mx-auto grid w-full max-w-[1400px] flex-1 grid-cols-1 gap-12 overflow-y-auto px-6 pb-16 pt-6 md:grid-cols-12 md:gap-10 md:px-10 md:pt-10">
               <nav className="md:col-span-8" aria-label="Navegação principal">
-                <div className="font-mono text-[11px] uppercase tracking-[0.22em] text-muted-foreground">
+                <div className="text-[11px] font-medium uppercase tracking-[0.22em] text-muted-foreground">
                   Serviços
                 </div>
                 <ul className="mt-5 flex flex-col gap-1.5 md:gap-2">
@@ -185,7 +185,7 @@ export function Navbar() {
                   ))}
                 </ul>
 
-                <div className="mt-12 font-mono text-[11px] uppercase tracking-[0.22em] text-muted-foreground md:mt-14">
+                <div className="mt-12 text-[11px] font-medium uppercase tracking-[0.22em] text-muted-foreground md:mt-14">
                   Navegar
                 </div>
                 <ul className="mt-5 flex flex-wrap gap-x-8 gap-y-3 md:gap-x-10">
@@ -204,7 +204,7 @@ export function Navbar() {
                   ))}
                 </ul>
 
-                <div className="mt-12 font-mono text-[11px] uppercase tracking-[0.22em] text-muted-foreground md:mt-14">
+                <div className="mt-12 text-[11px] font-medium uppercase tracking-[0.22em] text-muted-foreground md:mt-14">
                   Nesta página
                 </div>
                 <ul className="mt-5 flex flex-wrap gap-x-8 gap-y-3 md:gap-x-10">
@@ -225,7 +225,7 @@ export function Navbar() {
               </nav>
 
               <aside className="md:col-span-4 md:border-l md:border-border md:pl-10">
-                <div className="font-mono text-[11px] uppercase tracking-[0.22em] text-muted-foreground">
+                <div className="text-[11px] font-medium uppercase tracking-[0.22em] text-muted-foreground">
                   Contato
                 </div>
                 <div className="mt-6 flex flex-col gap-4 text-base text-foreground md:text-lg">
@@ -242,7 +242,7 @@ export function Navbar() {
                   className="group mt-10 inline-flex items-center gap-3 text-base font-medium text-foreground md:text-lg"
                 >
                   <span className="border-b border-foreground pb-1">
-                    Agendar Diagnóstico
+                    Fale com a gente
                   </span>
                   <span aria-hidden className="transition-transform group-hover:translate-x-1">
                     →

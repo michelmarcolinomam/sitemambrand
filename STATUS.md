@@ -326,6 +326,10 @@ proposta aprovada antes do código (prévia: https://mam-hero-previa.vercel.app)
   que leva para `/diagnostico-lead`. "Histórias" também ficou SEM a linha "07 — Histórias" (pedido dele); a única
   linha "08 — Próximo passo" do contato saiu em seguida. **A home não tem mais NENHUMA linha numerada
   (kicker) — não recolocar.** O componente `SectionKicker` continua existindo para as outras páginas.
+  **Menu aberto (hambúrguer) alinhado à home nova:** botão "Agendar Diagnóstico" → "Fale com a gente";
+  atalhos "Sinais" → "Brand Gap" e "Repertório" → "Projetos" (menu e rodapé); rótulos pequenos (Serviços,
+  Navegar, Nesta página, Contato, Menu, Fechar) saíram da fonte mono e foram para a sans, como ele prefere.
+  Em aberto: se "Brand Gap" entra na lista de Serviços do menu (ainda não tem página).
 
 ## Rótulos e Embalagens — `/rotulos-e-embalagens` + `/admin/galeria`
 
