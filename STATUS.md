@@ -324,7 +324,8 @@ proposta aprovada antes do código (prévia: https://mam-hero-previa.vercel.app)
   Ciclo de Marca também ficou SEM a linha "06 — Metodologia proprietária" (pedido dele). Restam numeradas só
   "07 — Histórias" e "08 — Próximo passo". Abaixo do parágrafo do Ciclo entrou o link **"Faça seu Diagnóstico →"**,
   que leva para `/diagnostico-lead`. "Histórias" também ficou SEM a linha "07 — Histórias" (pedido dele); a única
-  linha numerada que resta na home é "08 — Próximo passo" (contato).
+  linha "08 — Próximo passo" do contato saiu em seguida. **A home não tem mais NENHUMA linha numerada
+  (kicker) — não recolocar.** O componente `SectionKicker` continua existindo para as outras páginas.
 
 ## Rótulos e Embalagens — `/rotulos-e-embalagens` + `/admin/galeria`
 

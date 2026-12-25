@@ -1,7 +1,6 @@
 import { useState } from "react";
 import { Play } from "lucide-react";
 import { FadeIn } from "./FadeIn";
-import { SectionKicker } from "./SectionKicker";
 import { VideoLightbox } from "./VideoLightbox";
 import img01 from "@/assets/historias/01.jpg";
 import img02 from "@/assets/historias/02.jpg";

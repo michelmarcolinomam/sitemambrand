@@ -4,7 +4,6 @@ import { toast } from "sonner";
 import { trackLead, getOrigin } from "@/lib/tracking";
 import { Linkedin, Instagram, Youtube, MessageCircle } from "lucide-react";
 import { FadeIn } from "./FadeIn";
-import { SectionKicker } from "./SectionKicker";
 
 const contactSchema = z.object({
   name: z.string().trim().min(1, "Informe seu nome.").max(100),
@@ -79,12 +78,8 @@ export function ContactCTA() {
   return (
     <section id="contato" className="border-t border-border px-6 py-28 md:px-10 md:py-44">
       <div className="mx-auto max-w-[1400px]">
-        <FadeIn>
-          <SectionKicker number="08" label="Próximo passo" />
-        </FadeIn>
-
         <FadeIn delay={0.05}>
-          <h2 className="mt-12 max-w-[22ch] font-display text-[clamp(2.5rem,7vw,6.25rem)] font-semibold leading-[0.98] tracking-[-0.035em]">
+          <h2 className="max-w-[22ch] font-display text-[clamp(2.5rem,7vw,6.25rem)] font-semibold leading-[0.98] tracking-[-0.035em]">
             Sua marca está pronta para a{" "}
             <span className="font-light italic text-mint-ink">próxima fase?</span>
           </h2>
