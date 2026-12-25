@@ -265,6 +265,23 @@ lead do produto de ticket alto (R$ 10.000). Está **pronta e testada em local, N
 | **Rótulos e Embalagens** | `src/routes/rotulos-e-embalagens.tsx` → `/rotulos-e-embalagens` | ✅ No ar — 3 formatos fixos + mosaico que se recompõe (2026-10-02). Ver ponto de retomada |
 | **Painel admin** | `src/routes/admin/*` → `/admin` | ✅ Funcionando (2026-07-13) |
 
+## Home — nova linguagem (dores do mercado) (2026-12-25)
+
+O Michel está reescrevendo a home para falar das dores do mercado. Feito por etapas, cada uma com
+proposta aprovada antes do código (prévia: https://mam-hero-previa.vercel.app).
+
+- [x] **Hero** (`Hero.tsx`): frase "Marca não é o que você diz que é, / é o que o seu cliente diz que é."
+  (2ª metade sempre em linha própria, itálico cinza) + crédito pequeno "Adaptado de Marty Neumeier,
+  The Brand Gap" + texto curto no canto (o gap que impede o crescimento · 13 anos). O hero fica ENXUTO:
+  o Michel recusou colocar as dores dentro dele.
+- [x] **Seção 02 "Os sinais"** (`Problema.tsx`, âncora `#problema` mantida): substitui "A tese".
+  "O gap aparece em três sinais": desconto para vender · cliente não lembra · bons profissionais não ficam.
+  Item "Tese" virou "Sinais" no menu (Navbar) e no rodapé.
+- [ ] **Commitado só localmente — NÃO está no ar.** Subir só com o ok do Michel.
+- [ ] Em aberto: manter/mover/tirar o crédito ao Neumeier; `Observando.tsx` repete a frase do hero
+  ("Marca não é o que a empresa diz que é…") e precisa mudar; `Services.tsx` sem Estúdio e Rótulos;
+  kickers com dois "07" e sem "01"; Repertório/Histórias com clientes fictícios.
+
 ## Rótulos e Embalagens — `/rotulos-e-embalagens` + `/admin/galeria`
 
 Ver o ponto de retomada no topo (2026-08-18). O modelo antigo de projeto + conjunto de imagens
