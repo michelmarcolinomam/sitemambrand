@@ -1,13 +1,13 @@
 import { Link } from "@tanstack/react-router";
 import { FadeIn } from "./FadeIn";
 
-const services: { number: string; name: string; desc: string; to?: string }[] = [
+const services: { number: string; name: string; desc: string; to?: string; href?: string }[] = [
   {
-    // Sem página própria por enquanto: cai no "Saber mais" (#contato). Quando a LP do Brand Gap
-    // estiver no ar, apontar `to` para ela.
+    // A LP do Brand Gap é servida pelo servidor (fora do roteador): usa `href`, não `to`.
     number: "01",
     name: "Brand Gap",
     desc: "Diagnóstico que mede a distância entre a mensagem que a sua marca declara e a que o seu cliente realmente compreende.",
+    href: "/brand-gap",
   },
   {
     number: "02",
@@ -62,7 +62,7 @@ export function Services() {
                   </Link>
                 ) : (
                   <a
-                    href="#contato"
+                    href={s.href ?? "#contato"}
                     className="col-span-12 inline-flex items-center gap-2 text-sm font-medium text-foreground md:col-span-2 md:justify-end"
                   >
                     <span className="border-b border-foreground/40 pb-0.5 transition-colors group-hover:border-foreground">

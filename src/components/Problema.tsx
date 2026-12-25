@@ -15,11 +15,11 @@ const sinais = [
   },
 ];
 
-// Destino provisório: trocar para a LP do Brand Gap quando ela estiver no ar.
+// Leva à LP do Brand Gap (/brand-gap). É <a> comum porque a LP é servida pelo servidor, fora do roteador.
 function ConhecaBrandGap({ className = "" }: { className?: string }) {
   return (
     <a
-      href="#contato"
+      href="/brand-gap"
       className={`group items-center gap-3 text-sm font-medium text-foreground ${className}`}
     >
       <span className="border-b border-foreground pb-1">Conheça o Brand Gap</span>

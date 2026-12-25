@@ -351,7 +351,26 @@ proposta aprovada antes do código (prévia: https://mam-hero-previa.vercel.app)
 - Descrição e prévia de link da home: falam da dor (marca diz uma coisa, cliente entende outra) e do Brand Gap.
 - Ficha da empresa (JSON-LD, `SITE_DESCRIPTION` em `src/lib/seo.ts`) e descrição-padrão do `__root.tsx`: "Assessoria estratégica de branding…" no lugar de "Consultoria especializada…".
 - Não mexido: o texto visível do rodapé ainda diz "Consultoria especializada…" (`Footer.tsx`).
-- Quando a página do Brand Gap for publicada: título, descrição e entrada no sitemap próprios.
+
+### LP do Brand Gap no ar em `/brand-gap` (25/12)
+O Michel mandou subir a proposta 1 como está ("depois eu vou alterando", vai anunciar no Google).
+- **Página:** `src/routes/brand-gap.ts` serve `design/aprovados/brand-gap.html` (mesmo esquema da LP do diagnóstico).
+  Esse HTML é GERADO, não editar à mão. Fluxo para alterar: editar `~/Desktop/_MAM_Agencia/Brand-Gap/lp/lp-corpo.html`
+  ou `lp.css` → `python3 build_lp.py` → `python3 para_o_site.py` → build e deploy do site.
+  Fontes, logos e foto saíram de dentro do HTML e ficam em `public/brand-gap/` (a página caiu de 800 KB para 78 KB).
+- **Formulário:** `src/routes/api/public/brand-gap-lead.ts` → gestor (Comercial). O gestor só aceita os tipos
+  contato/diagnostico/alinhamento, então o Brand Gap entra como `alinhamento`, com "[Brand Gap]" no começo da mensagem
+  e `landing_url` = /brand-gap. No CRM aparece com a etiqueta "Alinhamento" até os rótulos do gestor serem trocados
+  (`components/ComCrm.js`, `lib/comercial.js` em `~/Documents/gestor-mam`).
+- **Medição:** GA4 `G-BSFQ9JTVPQ` e pixel do Meta (os mesmos da LP do diagnóstico); evento `generate_lead` (Google) e
+  `Lead` (Meta) no envio; gclid e UTMs vão junto com o contato. A etiqueta de conversão do Google Ads (`AW-…`) ainda
+  não existe: entra no cabeçalho gerado pelo `para_o_site.py` quando a conta do Ads tiver.
+- **Links do site:** "Conheça o Brand Gap" (home), "Saber mais" do Brand Gap, barra do topo, menu aberto (Serviços)
+  e rodapé levam a `/brand-gap` (`<a href>` comum: a LP é servida pelo servidor, fora do roteador).
+  O atalho "Brand Gap" da lista de seções da home, no menu aberto, continua indo para a seção da home.
+- **Busca:** título, descrição, canônico e prévia de link próprios; entrada no sitemap.
+- **Pendências:** logo da Liz (ainda em letra) · rótulo "Brand Gap" no gestor · etiqueta de conversão do Google Ads ·
+  a LP de agosto (`/alinhamento`, arquivos soltos de outra sessão, nunca publicada) ficou de fora.
 
 ## Rótulos e Embalagens — `/rotulos-e-embalagens` + `/admin/galeria`
 

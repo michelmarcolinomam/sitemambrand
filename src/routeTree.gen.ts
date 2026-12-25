@@ -12,6 +12,7 @@ import { Route as rootRouteImport } from './routes/__root'
 import { Route as IndexRouteImport } from './routes/index'
 import { Route as AdminRouteRouteImport } from './routes/admin/route'
 import { Route as AudiovisualRouteImport } from './routes/audiovisual'
+import { Route as BrandGapRouteImport } from './routes/brand-gap'
 import { Route as BrandingRouteImport } from './routes/branding'
 import { Route as CicloDeMarcaRouteImport } from './routes/ciclo-de-marca'
 import { Route as DiagnosticoLeadRouteImport } from './routes/diagnostico-lead'
@@ -29,6 +30,7 @@ import { Route as AdminGaleriaRouteImport } from './routes/admin/galeria'
 import { Route as AdminProjetosRouteImport } from './routes/admin/projetos'
 import { Route as CasesSlugRouteImport } from './routes/cases.$slug'
 import { Route as AdminCasesIdRouteImport } from './routes/admin/cases.$id'
+import { Route as ApiPublicBrandGapLeadRouteImport } from './routes/api/public/brand-gap-lead'
 import { Route as ApiPublicContactRouteImport } from './routes/api/public/contact'
 import { Route as ApiPublicDiagnosticLeadRouteImport } from './routes/api/public/diagnostic-lead'
 
@@ -45,6 +47,11 @@ const AdminRouteRoute = AdminRouteRouteImport.update({
 const AudiovisualRoute = AudiovisualRouteImport.update({
   id: '/audiovisual',
   path: '/audiovisual',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const BrandGapRoute = BrandGapRouteImport.update({
+  id: '/brand-gap',
+  path: '/brand-gap',
   getParentRoute: () => rootRouteImport,
 } as any)
 const BrandingRoute = BrandingRouteImport.update({
@@ -132,6 +139,11 @@ const AdminCasesIdRoute = AdminCasesIdRouteImport.update({
   path: '/cases/$id',
   getParentRoute: () => AdminRouteRoute,
 } as any)
+const ApiPublicBrandGapLeadRoute = ApiPublicBrandGapLeadRouteImport.update({
+  id: '/api/public/brand-gap-lead',
+  path: '/api/public/brand-gap-lead',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const ApiPublicContactRoute = ApiPublicContactRouteImport.update({
   id: '/api/public/contact',
   path: '/api/public/contact',
@@ -147,6 +159,7 @@ export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
   '/admin': typeof AdminRouteRouteWithChildren
   '/audiovisual': typeof AudiovisualRoute
+  '/brand-gap': typeof BrandGapRoute
   '/branding': typeof BrandingRoute
   '/ciclo-de-marca': typeof CicloDeMarcaRoute
   '/diagnostico-lead': typeof DiagnosticoLeadRoute
@@ -164,12 +177,14 @@ export interface FileRoutesByFullPath {
   '/cases/$slug': typeof CasesSlugRoute
   '/admin/': typeof AdminIndexRoute
   '/admin/cases/$id': typeof AdminCasesIdRoute
+  '/api/public/brand-gap-lead': typeof ApiPublicBrandGapLeadRoute
   '/api/public/contact': typeof ApiPublicContactRoute
   '/api/public/diagnostic-lead': typeof ApiPublicDiagnosticLeadRoute
 }
 export interface FileRoutesByTo {
   '/': typeof IndexRoute
   '/audiovisual': typeof AudiovisualRoute
+  '/brand-gap': typeof BrandGapRoute
   '/branding': typeof BrandingRoute
   '/ciclo-de-marca': typeof CicloDeMarcaRoute
   '/diagnostico-lead': typeof DiagnosticoLeadRoute
@@ -187,6 +202,7 @@ export interface FileRoutesByTo {
   '/cases/$slug': typeof CasesSlugRoute
   '/admin': typeof AdminIndexRoute
   '/admin/cases/$id': typeof AdminCasesIdRoute
+  '/api/public/brand-gap-lead': typeof ApiPublicBrandGapLeadRoute
   '/api/public/contact': typeof ApiPublicContactRoute
   '/api/public/diagnostic-lead': typeof ApiPublicDiagnosticLeadRoute
 }
@@ -195,6 +211,7 @@ export interface FileRoutesById {
   '/': typeof IndexRoute
   '/admin': typeof AdminRouteRouteWithChildren
   '/audiovisual': typeof AudiovisualRoute
+  '/brand-gap': typeof BrandGapRoute
   '/branding': typeof BrandingRoute
   '/ciclo-de-marca': typeof CicloDeMarcaRoute
   '/diagnostico-lead': typeof DiagnosticoLeadRoute
@@ -212,6 +229,7 @@ export interface FileRoutesById {
   '/cases/$slug': typeof CasesSlugRoute
   '/admin/': typeof AdminIndexRoute
   '/admin/cases/$id': typeof AdminCasesIdRoute
+  '/api/public/brand-gap-lead': typeof ApiPublicBrandGapLeadRoute
   '/api/public/contact': typeof ApiPublicContactRoute
   '/api/public/diagnostic-lead': typeof ApiPublicDiagnosticLeadRoute
 }
@@ -221,6 +239,7 @@ export interface FileRouteTypes {
     | '/'
     | '/admin'
     | '/audiovisual'
+    | '/brand-gap'
     | '/branding'
     | '/ciclo-de-marca'
     | '/diagnostico-lead'
@@ -238,12 +257,14 @@ export interface FileRouteTypes {
     | '/cases/$slug'
     | '/admin/'
     | '/admin/cases/$id'
+    | '/api/public/brand-gap-lead'
     | '/api/public/contact'
     | '/api/public/diagnostic-lead'
   fileRoutesByTo: FileRoutesByTo
   to:
     | '/'
     | '/audiovisual'
+    | '/brand-gap'
     | '/branding'
     | '/ciclo-de-marca'
     | '/diagnostico-lead'
@@ -261,6 +282,7 @@ export interface FileRouteTypes {
     | '/cases/$slug'
     | '/admin'
     | '/admin/cases/$id'
+    | '/api/public/brand-gap-lead'
     | '/api/public/contact'
     | '/api/public/diagnostic-lead'
   id:
@@ -268,6 +290,7 @@ export interface FileRouteTypes {
     | '/'
     | '/admin'
     | '/audiovisual'
+    | '/brand-gap'
     | '/branding'
     | '/ciclo-de-marca'
     | '/diagnostico-lead'
@@ -285,6 +308,7 @@ export interface FileRouteTypes {
     | '/cases/$slug'
     | '/admin/'
     | '/admin/cases/$id'
+    | '/api/public/brand-gap-lead'
     | '/api/public/contact'
     | '/api/public/diagnostic-lead'
   fileRoutesById: FileRoutesById
@@ -293,6 +317,7 @@ export interface RootRouteChildren {
   IndexRoute: typeof IndexRoute
   AdminRouteRoute: typeof AdminRouteRouteWithChildren
   AudiovisualRoute: typeof AudiovisualRoute
+  BrandGapRoute: typeof BrandGapRoute
   BrandingRoute: typeof BrandingRoute
   CicloDeMarcaRoute: typeof CicloDeMarcaRoute
   DiagnosticoLeadRoute: typeof DiagnosticoLeadRoute
@@ -305,6 +330,7 @@ export interface RootRouteChildren {
   SitemapDotxmlRoute: typeof SitemapDotxmlRoute
   SobreRoute: typeof SobreRoute
   CasesSlugRoute: typeof CasesSlugRoute
+  ApiPublicBrandGapLeadRoute: typeof ApiPublicBrandGapLeadRoute
   ApiPublicContactRoute: typeof ApiPublicContactRoute
   ApiPublicDiagnosticLeadRoute: typeof ApiPublicDiagnosticLeadRoute
 }
@@ -330,6 +356,13 @@ declare module '@tanstack/react-router' {
       path: '/audiovisual'
       fullPath: '/audiovisual'
       preLoaderRoute: typeof AudiovisualRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/brand-gap': {
+      id: '/brand-gap'
+      path: '/brand-gap'
+      fullPath: '/brand-gap'
+      preLoaderRoute: typeof BrandGapRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/branding': {
@@ -451,6 +484,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof AdminCasesIdRouteImport
       parentRoute: typeof AdminRouteRoute
     }
+    '/api/public/brand-gap-lead': {
+      id: '/api/public/brand-gap-lead'
+      path: '/api/public/brand-gap-lead'
+      fullPath: '/api/public/brand-gap-lead'
+      preLoaderRoute: typeof ApiPublicBrandGapLeadRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/api/public/contact': {
       id: '/api/public/contact'
       path: '/api/public/contact'
@@ -492,6 +532,7 @@ const rootRouteChildren: RootRouteChildren = {
   IndexRoute: IndexRoute,
   AdminRouteRoute: AdminRouteRouteWithChildren,
   AudiovisualRoute: AudiovisualRoute,
+  BrandGapRoute: BrandGapRoute,
   BrandingRoute: BrandingRoute,
   CicloDeMarcaRoute: CicloDeMarcaRoute,
   DiagnosticoLeadRoute: DiagnosticoLeadRoute,
@@ -504,6 +545,7 @@ const rootRouteChildren: RootRouteChildren = {
   SitemapDotxmlRoute: SitemapDotxmlRoute,
   SobreRoute: SobreRoute,
   CasesSlugRoute: CasesSlugRoute,
+  ApiPublicBrandGapLeadRoute: ApiPublicBrandGapLeadRoute,
   ApiPublicContactRoute: ApiPublicContactRoute,
   ApiPublicDiagnosticLeadRoute: ApiPublicDiagnosticLeadRoute,
 }

@@ -15,6 +15,7 @@ const STATIC_ENTRIES: SitemapEntry[] = [
   { path: "/", changefreq: "weekly", priority: "1.0" },
   { path: "/branding", changefreq: "monthly", priority: "0.9" },
   { path: "/rebranding", changefreq: "monthly", priority: "0.9" },
+  { path: "/brand-gap", changefreq: "monthly", priority: "0.9" },
   { path: "/ciclo-de-marca", changefreq: "monthly", priority: "0.8" },
   { path: "/audiovisual", changefreq: "monthly", priority: "0.8" },
   { path: "/rotulos-e-embalagens", changefreq: "monthly", priority: "0.8" },

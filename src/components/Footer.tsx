@@ -19,7 +19,7 @@ export function Footer() {
           </div>
           <ul className="mt-4 space-y-2 text-sm text-foreground">
             {/* Atalhos para seções da home: pelo roteador (to="/" + hash) funcionam a partir de qualquer página. */}
-            <li><Link to="/" hash="problema" className="hover:underline">Brand Gap</Link></li>
+            <li><a href="/brand-gap" className="hover:underline">Brand Gap</a></li>
             <li><Link to="/" hash="repertorio" className="hover:underline">Projetos</Link></li>
             <li><Link to="/" hash="servicos" className="hover:underline">Serviços</Link></li>
             <li><Link to="/" hash="ciclo" className="hover:underline">Ciclo de Marca</Link></li>

@@ -6,19 +6,18 @@ type PageItem = { label: string; to: string };
 
 // Barra do desktop — itens à vista (decisão do Michel, 2026-08).
 // "Estúdio" aponta pro audiovisual; "Rótulos e Embalagens" é página "em breve".
-// Brand Gap ainda sem página própria: leva à seção dele na home (#problema). Trocar por `to` quando a LP sair.
-const primaryNav: ({ label: string; to: string } | { label: string; hash: string })[] = [
+// Brand Gap leva à LP (/brand-gap), servida pelo servidor fora do roteador: por isso `href`, não `to`.
+const primaryNav: ({ label: string; to: string } | { label: string; hash: string } | { label: string; href: string })[] = [
   { label: "A MAM", to: "/sobre" },
-  { label: "Brand Gap", hash: "problema" },
+  { label: "Brand Gap", href: "/brand-gap" },
   { label: "Branding", to: "/branding" },
   { label: "Rebranding", to: "/rebranding" },
 ];
 
 // Menu completo (hambúrguer) — vale pro desktop ("o resto") e é a navegação do celular.
-// O Brand Gap ainda não tem página própria: por enquanto leva à seção dele na home (#problema).
-// Quando a LP do Brand Gap estiver no ar, trocar `hash` por `to`.
-const services: ({ label: string; to: string } | { label: string; hash: string })[] = [
-  { label: "Brand Gap", hash: "problema" },
+// O Brand Gap leva à LP (/brand-gap), servida pelo servidor fora do roteador: por isso `href`.
+const services: ({ label: string; to: string } | { label: string; hash: string } | { label: string; href: string })[] = [
+  { label: "Brand Gap", href: "/brand-gap" },
   { label: "Branding", to: "/branding" },
   { label: "Rebranding", to: "/rebranding" },
   { label: "Ciclo de Marca", to: "/ciclo-de-marca" },
@@ -103,6 +102,14 @@ export function Navbar() {
                   >
                     {item.label}
                   </Link>
+                ) : "href" in item ? (
+                  <a
+                    key={item.label}
+                    href={item.href}
+                    className="whitespace-nowrap border-b border-transparent pb-0.5 text-sm font-medium text-foreground transition-colors hover:border-foreground"
+                  >
+                    {item.label}
+                  </a>
                 ) : (
                   <button
                     key={item.label}
@@ -195,6 +202,15 @@ export function Navbar() {
                             {s.label}
                           </span>
                         </Link>
+                      ) : "href" in s ? (
+                        <a
+                          href={s.href}
+                          className="group block font-display text-[clamp(1.9rem,4.4vw,3.4rem)] font-semibold leading-[1.06] tracking-[-0.02em] text-foreground"
+                        >
+                          <span className="transition-colors group-hover:text-mint-ink group-hover:italic group-hover:font-light">
+                            {s.label}
+                          </span>
+                        </a>
                       ) : (
                         <button
                           type="button"
