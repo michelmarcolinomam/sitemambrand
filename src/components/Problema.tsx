@@ -31,7 +31,7 @@ function ConhecaBrandGap({ className = "" }: { className?: string }) {
 
 export function Problema() {
   return (
-    <section id="problema" className="border-t border-border px-6 py-28 md:px-10 md:py-44">
+    <section id="problema" className="border-t border-border bg-[#f5f5f5] px-6 py-28 md:px-10 md:py-44">
       <div className="mx-auto grid max-w-[1400px] gap-16 md:grid-cols-12 md:gap-12">
         <FadeIn className="md:col-span-5">
           <SectionKicker number="02" label="Os sinais" />
