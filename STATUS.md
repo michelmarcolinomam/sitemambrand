@@ -303,7 +303,8 @@ proposta aprovada antes do código (prévia: https://mam-hero-previa.vercel.app)
   06 Observando · 07 Histórias · 08 Contato. Serviços também ficou SEM a linha "04 — Como ajudamos"
   (ele mandou tirar): a numeração visível começa no 05 (Ciclo).
   Carrossel "Alguns projetos em destaque": as SETAS saíram de baixo e foram para as laterais da imagem, no meio
-  da altura, centradas na borda do projeto em foco (no celular, por dentro da imagem); embaixo ficou só o contador.
+  da altura, centradas na borda do projeto em foco (no celular, por dentro da imagem). O contador "01 / 06" também
+  saiu (ele mandou remover); abaixo do carrossel ficou só um respiro.
 
 ## Rótulos e Embalagens — `/rotulos-e-embalagens` + `/admin/galeria`
 

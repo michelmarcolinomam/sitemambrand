@@ -1,4 +1,4 @@
-import { useCallback, useEffect, useState } from "react";
+import { useCallback } from "react";
 import useEmblaCarousel from "embla-carousel-react";
 import { ArrowLeft, ArrowRight } from "lucide-react";
 import { FadeIn } from "./FadeIn";
@@ -25,25 +25,9 @@ export function Repertorio() {
     containScroll: false,
     dragFree: false,
   });
-  const [selected, setSelected] = useState(0);
 
   const scrollPrev = useCallback(() => emblaApi?.scrollPrev(), [emblaApi]);
   const scrollNext = useCallback(() => emblaApi?.scrollNext(), [emblaApi]);
-
-  useEffect(() => {
-    if (!emblaApi) return;
-    const onSelect = () => setSelected(emblaApi.selectedScrollSnap());
-    onSelect();
-    emblaApi.on("select", onSelect);
-    emblaApi.on("reInit", onSelect);
-    return () => {
-      emblaApi.off("select", onSelect);
-      emblaApi.off("reInit", onSelect);
-    };
-  }, [emblaApi]);
-
-  const total = projects.length;
-  const counter = `${String(selected + 1).padStart(2, "0")} / ${String(total).padStart(2, "0")}`;
 
   return (
     <section id="repertorio" className="border-t border-border bg-background">
@@ -117,12 +101,8 @@ export function Repertorio() {
           <ArrowRight className="h-4 w-4 md:h-5 md:w-5" />
         </button>
 
-        {/* Contador */}
-        <div className="mx-auto flex max-w-[1400px] items-center gap-6 px-6 pt-6 pb-2 md:px-10 md:pt-8">
-          <div className="text-xs font-medium uppercase tracking-[0.22em] tabular-nums text-muted-foreground">
-            {counter}
-          </div>
-        </div>
+        {/* Respiro abaixo do carrossel (o contador foi removido). */}
+        <div className="h-12 md:h-16" aria-hidden />
       </div>
     </section>
   );
