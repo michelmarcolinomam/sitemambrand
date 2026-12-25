@@ -340,7 +340,11 @@ proposta aprovada antes do código (prévia: https://mam-hero-previa.vercel.app)
   funcionam de qualquer página (antes eram `#…` soltos e só funcionavam na home). Atenção: abrir a home já com
   `#seção` no endereço (carga completa) NÃO rola até a seção — nem em produção; só a navegação interna rola.
   ✅ **HOME APROVADA pelo Michel em 25/12/2026** ("agora sim temos uma home correta, aprovado"), no estado do
-  commit local desta data. Ainda NÃO publicada: falta decidir o que fazer com a moldura vazia do vídeo.
+  commit `e5402a5`. **PUBLICADA em mambrand.com.br no mesmo dia**, com a moldura do vídeo visível e vazia por
+  decisão dele ("pode deixar com a moldura sim"). Pendências: (1) o arquivo do vídeo 1080×1920; (2) LP do Brand
+  Gap no ar, para trocar o destino de "Conheça o Brand Gap", do "Saber mais" e dos itens Brand Gap do menu;
+  (3) botão "Fale com a gente" → WhatsApp + CRM (roteiro em `design/BRIEFING-CRM-WHATSAPP.md`);
+  (4) hero "mais de 13 anos" × seção "20 anos"; (5) projetos e histórias ainda com clientes fictícios.
 
 ## Rótulos e Embalagens — `/rotulos-e-embalagens` + `/admin/galeria`
 
