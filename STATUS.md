@@ -277,7 +277,7 @@ proposta aprovada antes do código (prévia: https://mam-hero-previa.vercel.app)
 - [x] **Seção 02 "Os sinais"** (`Problema.tsx`, âncora `#problema` mantida): substitui "A tese".
   "O gap aparece em três sinais": desconto para vender · cliente não lembra · bons profissionais não ficam.
   Item "Tese" virou "Sinais" no menu (Navbar) e no rodapé.
-- [ ] **Commitado só localmente — NÃO está no ar.** Subir só com o ok do Michel.
+- [x] **No ar em mambrand.com.br desde 25/12/2026** (commit `066180a`, com o ok do Michel).
 - [ ] Em aberto: manter/mover/tirar o crédito ao Neumeier; `Observando.tsx` repete a frase do hero
   ("Marca não é o que a empresa diz que é…") e precisa mudar; `Services.tsx` sem Estúdio e Rótulos;
   kickers com dois "07" e sem "01"; Repertório/Histórias com clientes fictícios.
