@@ -1,5 +1,4 @@
 import { FadeIn } from "./FadeIn";
-import { SectionKicker } from "./SectionKicker";
 
 const sinais = [
   {
@@ -34,8 +33,7 @@ export function Problema() {
     <section id="problema" className="border-t border-border bg-[#f5f5f5] px-6 py-28 md:px-10 md:py-44">
       <div className="mx-auto grid max-w-[1400px] gap-16 md:grid-cols-12 md:gap-12">
         <FadeIn className="md:col-span-5">
-          <SectionKicker number="02" label="Os sinais" />
-          <h2 className="mt-10 font-display text-[clamp(2.5rem,5.5vw,5rem)] font-semibold leading-[1] tracking-[-0.035em]">
+          <h2 className="font-display text-[clamp(2.5rem,5.5vw,5rem)] font-semibold leading-[1] tracking-[-0.035em]">
             Brand Gap
           </h2>
           <p className="mt-6 max-w-[22ch] text-balance font-display text-[clamp(1.5rem,2.4vw,2.25rem)] font-light italic leading-[1.15] tracking-[-0.02em] text-mint-ink">

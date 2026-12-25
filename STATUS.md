@@ -289,7 +289,9 @@ proposta aprovada antes do código (prévia: https://mam-hero-previa.vercel.app)
   home ("aquilo é para dentro da landing page"). Na home o Brand Gap é só texto, no desenho que já existe.
   Pendente: hero diz "mais de 13 anos" (a MAM) e a seção "20 anos" (trajetória do Michel).
   Também commitado localmente (25/12): seção 02 com fundo cinza claro `#f5f5f5`; hero SEM a linha
-  "MAM Brand — Inteligência estratégica para marcas" (o Michel mandou tirar).
+  "MAM Brand — Inteligência estratégica para marcas" (o Michel mandou tirar). Botão do hero virou
+  "Fale com a gente" (só o texto; segue apontando para `#contato` — a ida ao WhatsApp + CRM é etapa futura,
+  roteiro em `design/BRIEFING-CRM-WHATSAPP.md`). Seção 02 SEM a linha "02 — Os sinais" (ele mandou tirar).
 
 ## Rótulos e Embalagens — `/rotulos-e-embalagens` + `/admin/galeria`
 
