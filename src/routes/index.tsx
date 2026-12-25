@@ -43,8 +43,8 @@ function Index() {
         <Problema />
         <Repertorio />
         <Services />
-        <CicloDeMarca />
         <Observando />
+        <CicloDeMarca />
         <Historias />
         <ContactCTA />
       </main>

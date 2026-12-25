@@ -309,7 +309,9 @@ proposta aprovada antes do código (prévia: https://mam-hero-previa.vercel.app)
   "Alguns projetos em destaque." entrou o link **"Mais projetos →"**, que leva para `/branding` (pedido dele).
   **Serviços (25/12, pedido dele):** saíram "Consulting" e "Ciclo de Marca"; a lista ficou com TRÊS:
   01 Brand Gap (sem página ainda → "Saber mais" vai para `#contato`) · 02 Branding · 03 Rebranding.
-  Título passou a "Três frentes, uma única lógica: decidir antes de executar."
+  Título passou a "Três frentes, uma única lógica: decidir antes de executar." Os três links dizem "Saber mais".
+  **Ordem atual (25/12, última):** Hero · Brand Gap · Projetos em destaque · Serviços · **05 Observando** (subiu)
+  · 06 Ciclo de Marca · 07 Histórias · 08 Contato.
 
 ## Rótulos e Embalagens — `/rotulos-e-embalagens` + `/admin/galeria`
 

@@ -34,7 +34,7 @@ export function CicloDeMarca() {
     <section id="ciclo" className="border-t border-border bg-mint px-6 py-28 md:px-10 md:py-44">
       <div className="mx-auto max-w-[1400px]">
         <FadeIn>
-          <SectionKicker number="05" label="Metodologia proprietária" />
+          <SectionKicker number="06" label="Metodologia proprietária" />
         </FadeIn>
 
         <div className="mt-12 grid gap-12 md:grid-cols-12">
