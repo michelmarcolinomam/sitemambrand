@@ -36,7 +36,6 @@ const anchors: AnchorItem[] = [
   { label: "Serviços", hash: "servicos" },
   { label: "Repertório", hash: "repertorio" },
   { label: "Histórias", hash: "historias" },
-  { label: "Projetos", hash: "projetos" },
   { label: "Contato", hash: "contato" },
 ];
 

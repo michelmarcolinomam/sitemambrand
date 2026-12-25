@@ -20,7 +20,6 @@ export function Footer() {
             <li><a href="#ciclo" className="hover:underline">Ciclo de Marca</a></li>
             <li><a href="#servicos" className="hover:underline">Serviços</a></li>
             <li><a href="#repertorio" className="hover:underline">Repertório</a></li>
-            <li><a href="#projetos" className="hover:underline">Projetos</a></li>
           </ul>
         </div>
 

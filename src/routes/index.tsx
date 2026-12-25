@@ -8,7 +8,6 @@ import { Services } from "@/components/Services";
 import { Observando } from "@/components/Observando";
 import { Repertorio } from "@/components/Repertorio";
 import { Historias } from "@/components/Historias";
-import { Projetos } from "@/components/Projetos";
 import { ContactCTA } from "@/components/ContactCTA";
 import { Footer } from "@/components/Footer";
 
@@ -47,7 +46,6 @@ function Index() {
         <Observando />
         <Repertorio />
         <Historias />
-        <Projetos />
         <ContactCTA />
       </main>
       <Footer />

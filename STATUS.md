@@ -292,6 +292,8 @@ proposta aprovada antes do código (prévia: https://mam-hero-previa.vercel.app)
   "MAM Brand — Inteligência estratégica para marcas" (o Michel mandou tirar). Botão do hero virou
   "Fale com a gente" (só o texto; segue apontando para `#contato` — a ida ao WhatsApp + CRM é etapa futura,
   roteiro em `design/BRIEFING-CRM-WHATSAPP.md`). Seção 02 SEM a linha "02 — Os sinais" (ele mandou tirar).
+  Seção "07 — Cases narrados" (`Projetos.tsx`, "Decisões antes de entregáveis") REMOVIDA da home, do menu
+  e do rodapé a pedido dele; o arquivo foi apagado (está no histórico do git). "Histórias" segue como 07.
 
 ## Rótulos e Embalagens — `/rotulos-e-embalagens` + `/admin/galeria`
 
