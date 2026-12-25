@@ -83,7 +83,7 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
       {
         name: "description",
         content:
-          "Consultoria especializada em construção, evolução e reposicionamento de marcas. Mais de 13 anos de atuação em branding estratégico.",
+          "Assessoria estratégica de branding. Diagnóstico Brand Gap, branding e rebranding, há mais de 13 anos.",
       },
       {
         property: "og:title",
@@ -91,7 +91,8 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
       },
       {
         property: "og:description",
-        content: "Consultoria especializada em construção, evolução e reposicionamento de marcas.",
+        content:
+          "Assessoria estratégica de branding. Diagnóstico Brand Gap, branding e rebranding, há mais de 13 anos.",
       },
       { property: "og:type", content: "website" },
       { property: "og:url", content: SITE_URL },

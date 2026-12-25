@@ -346,6 +346,13 @@ proposta aprovada antes do código (prévia: https://mam-hero-previa.vercel.app)
   (3) botão "Fale com a gente" → WhatsApp + CRM (roteiro em `design/BRIEFING-CRM-WHATSAPP.md`);
   (4) hero "mais de 13 anos" × seção "20 anos"; (5) projetos e histórias ainda com clientes fictícios.
 
+### SEO da home atualizado (25/12)
+- Título da home: "MAM Brand | Assessoria estratégica de branding em Maringá".
+- Descrição e prévia de link da home: falam da dor (marca diz uma coisa, cliente entende outra) e do Brand Gap.
+- Ficha da empresa (JSON-LD, `SITE_DESCRIPTION` em `src/lib/seo.ts`) e descrição-padrão do `__root.tsx`: "Assessoria estratégica de branding…" no lugar de "Consultoria especializada…".
+- Não mexido: o texto visível do rodapé ainda diz "Consultoria especializada…" (`Footer.tsx`).
+- Quando a página do Brand Gap for publicada: título, descrição e entrada no sitemap próprios.
+
 ## Rótulos e Embalagens — `/rotulos-e-embalagens` + `/admin/galeria`
 
 Ver o ponto de retomada no topo (2026-08-18). O modelo antigo de projeto + conjunto de imagens

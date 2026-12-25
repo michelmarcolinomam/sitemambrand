@@ -14,20 +14,20 @@ import { Footer } from "@/components/Footer";
 export const Route = createFileRoute("/")({
   head: () => ({
     meta: [
-      { title: "MAM Brand — Consultoria estratégica para marcas" },
+      { title: "MAM Brand | Assessoria estratégica de branding em Maringá" },
       {
         name: "description",
         content:
-          "Há mais de 13 anos ajudamos empresas a identificar seu momento, reorganizar estratégias e construir marcas preparadas para crescer.",
+          "Sua marca diz uma coisa e o cliente entende outra? A MAM mede essa distância com o Brand Gap e conduz projetos de branding e rebranding há mais de 13 anos.",
       },
       {
         property: "og:title",
-        content: "MAM Brand — Consultoria estratégica para marcas",
+        content: "MAM Brand | Assessoria estratégica de branding em Maringá",
       },
       {
         property: "og:description",
         content:
-          "Construção, evolução e reposicionamento de marcas. Diagnóstico proprietário de Ciclo de Marca.",
+          "Sua marca diz uma coisa e o cliente entende outra? A MAM mede essa distância com o Brand Gap e conduz projetos de branding e rebranding há mais de 13 anos.",
       },
     ],
   }),
