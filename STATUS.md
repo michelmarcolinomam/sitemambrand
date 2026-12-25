@@ -321,6 +321,8 @@ proposta aprovada antes do código (prévia: https://mam-hero-previa.vercel.app)
   06 Ciclo · 07 Histórias · 08 Contato. Fundo dessa seção passou de menta para o cinza claro `#f5f5f5`
   (o mesmo do Brand Gap); título com "teoria" no lugar de "metodologia"; os dois parágrafos reescritos na voz
   de quem participou dos projetos ("Ajudamos… reorganizamos… trabalhamos ao lado… participamos").
+  Ciclo de Marca também ficou SEM a linha "06 — Metodologia proprietária" (pedido dele). Restam numeradas só
+  "07 — Histórias" e "08 — Próximo passo".
 
 ## Rótulos e Embalagens — `/rotulos-e-embalagens` + `/admin/galeria`
 

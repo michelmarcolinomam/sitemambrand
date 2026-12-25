@@ -1,5 +1,4 @@
 import { FadeIn } from "./FadeIn";
-import { SectionKicker } from "./SectionKicker";
 
 const phases = [
   { label: "Introdução", desc: "Construir fundação, identidade e narrativa." },
@@ -33,11 +32,7 @@ export function CicloDeMarca() {
   return (
     <section id="ciclo" className="border-t border-border bg-mint px-6 py-28 md:px-10 md:py-44">
       <div className="mx-auto max-w-[1400px]">
-        <FadeIn>
-          <SectionKicker number="06" label="Metodologia proprietária" />
-        </FadeIn>
-
-        <div className="mt-12 grid gap-12 md:grid-cols-12">
+        <div className="grid gap-12 md:grid-cols-12">
           <FadeIn delay={0.05} className="md:col-span-7">
             <h2 className="font-display text-[clamp(2.25rem,5vw,4.5rem)] font-semibold leading-[1.02] tracking-[-0.035em]">
               Ciclo de Marca.{" "}
