@@ -25,15 +25,16 @@ export function Observando() {
           <FadeIn delay={0.15}>
             <div className="mt-16 space-y-6 text-lg leading-relaxed text-foreground/75 md:text-xl">
               <p>
-                Vimos marcas nascerem com fundação sólida e marcas escalarem
-                sobre o vazio. Vimos lideranças confundirem execução com
-                estratégia, e outras tantas reconstruírem o sentido do negócio a
+                Ajudamos marcas a nascer com fundação sólida e reorganizamos
+                outras que tinham escalado sobre o vazio. Trabalhamos ao lado de
+                lideranças que confundiam execução com estratégia, e
+                participamos de negócios que reconstruíram o seu sentido a
                 partir de uma única decisão certa.
               </p>
               <p>
-                Essa observação consistente, ao longo de mais de 13 anos, é o
-                que sustenta a forma como a MAM pensa, diagnostica e direciona
-                marcas hoje.
+                Essa vivência de dentro dos projetos, ao longo de mais de 13
+                anos, é o que sustenta a forma como a MAM pensa, diagnostica e
+                direciona marcas hoje.
               </p>
             </div>
           </FadeIn>
