@@ -4,16 +4,8 @@ export function Hero() {
   return (
     <section className="relative px-6 pt-36 pb-28 md:px-10 md:pt-52 md:pb-44">
       <div className="mx-auto max-w-[1400px]">
-        <FadeIn>
-          <div className="flex flex-wrap items-center gap-x-4 gap-y-2 text-[11px] font-medium uppercase tracking-[0.24em] text-muted-foreground">
-            <span>MAM Brand</span>
-            <span className="hidden h-px w-12 bg-current opacity-40 sm:inline-block" aria-hidden />
-            <span>Inteligência estratégica para marcas</span>
-          </div>
-        </FadeIn>
-
         <FadeIn delay={0.1}>
-          <h1 className="mt-12 text-balance font-display text-[clamp(2.75rem,6.4vw,6.25rem)] font-semibold leading-[0.98] tracking-[-0.035em] text-foreground md:mt-16">
+          <h1 className="text-balance font-display text-[clamp(2.75rem,6.4vw,6.25rem)] font-semibold leading-[0.98] tracking-[-0.035em] text-foreground">
             Marca não é o que você diz que é,{" "}
             <span className="block font-light italic text-mint-ink">
               é o que o seu cliente diz que é.

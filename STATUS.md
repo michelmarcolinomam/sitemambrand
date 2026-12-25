@@ -288,6 +288,8 @@ proposta aprovada antes do código (prévia: https://mam-hero-previa.vercel.app)
   **Não fazer:** ele recusou com força levar a ponte, o bloco escuro ou qualquer peça visual da LP para a
   home ("aquilo é para dentro da landing page"). Na home o Brand Gap é só texto, no desenho que já existe.
   Pendente: hero diz "mais de 13 anos" (a MAM) e a seção "20 anos" (trajetória do Michel).
+  Também commitado localmente (25/12): seção 02 com fundo cinza claro `#f5f5f5`; hero SEM a linha
+  "MAM Brand — Inteligência estratégica para marcas" (o Michel mandou tirar).
 
 ## Rótulos e Embalagens — `/rotulos-e-embalagens` + `/admin/galeria`
 
