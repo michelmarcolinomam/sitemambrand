@@ -323,7 +323,8 @@ proposta aprovada antes do código (prévia: https://mam-hero-previa.vercel.app)
   de quem participou dos projetos ("Ajudamos… reorganizamos… trabalhamos ao lado… participamos").
   Ciclo de Marca também ficou SEM a linha "06 — Metodologia proprietária" (pedido dele). Restam numeradas só
   "07 — Histórias" e "08 — Próximo passo". Abaixo do parágrafo do Ciclo entrou o link **"Faça seu Diagnóstico →"**,
-  que leva para `/diagnostico-lead`.
+  que leva para `/diagnostico-lead`. "Histórias" também ficou SEM a linha "07 — Histórias" (pedido dele); a única
+  linha numerada que resta na home é "08 — Próximo passo" (contato).
 
 ## Rótulos e Embalagens — `/rotulos-e-embalagens` + `/admin/galeria`
 

@@ -55,8 +55,7 @@ export function Historias() {
     <section id="historias" className="border-t border-border bg-background">
       <div className="mx-auto max-w-[1400px] px-6 pt-28 pb-20 md:px-10 md:pt-44 md:pb-32">
         <FadeIn>
-          <SectionKicker number="07" label="Histórias" />
-          <h2 className="mt-10 max-w-[22ch] font-display text-[clamp(2.25rem,5vw,4.5rem)] font-semibold leading-[1.02] tracking-[-0.02em]">
+          <h2 className="max-w-[22ch] font-display text-[clamp(2.25rem,5vw,4.5rem)] font-semibold leading-[1.02] tracking-[-0.02em]">
             Marcas que fizeram parte{" "}
             <span className="font-light italic text-mint-ink">da nossa trajetória.</span>
           </h2>
