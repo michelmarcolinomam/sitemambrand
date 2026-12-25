@@ -28,7 +28,7 @@ const services = [
 
 export function Services() {
   return (
-    <section id="servicos" className="border-t border-border px-6 py-28 md:px-10 md:py-44">
+    <section id="servicos" className="px-6 py-28 md:px-10 md:py-44">
       <div className="mx-auto max-w-[1400px]">
         <FadeIn>
           <h2 className="max-w-[22ch] font-display text-[clamp(2.25rem,5vw,4.5rem)] font-semibold leading-[1.02] tracking-[-0.035em]">
