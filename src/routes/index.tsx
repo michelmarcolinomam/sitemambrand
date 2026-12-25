@@ -42,8 +42,8 @@ function Index() {
         <Hero />
         <Problema />
         <Repertorio />
-        <CicloDeMarca />
         <Services />
+        <CicloDeMarca />
         <Observando />
         <Historias />
         <ContactCTA />

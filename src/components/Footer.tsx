@@ -18,8 +18,8 @@ export function Footer() {
           <ul className="mt-4 space-y-2 text-sm text-foreground">
             <li><a href="#problema" className="hover:underline">Sinais</a></li>
             <li><a href="#repertorio" className="hover:underline">Repertório</a></li>
-            <li><a href="#ciclo" className="hover:underline">Ciclo de Marca</a></li>
             <li><a href="#servicos" className="hover:underline">Serviços</a></li>
+            <li><a href="#ciclo" className="hover:underline">Ciclo de Marca</a></li>
           </ul>
         </div>
 

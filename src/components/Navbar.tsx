@@ -33,8 +33,8 @@ const pages: PageItem[] = [
 const anchors: AnchorItem[] = [
   { label: "Sinais", hash: "problema" },
   { label: "Repertório", hash: "repertorio" },
-  { label: "Ciclo", hash: "ciclo" },
   { label: "Serviços", hash: "servicos" },
+  { label: "Ciclo", hash: "ciclo" },
   { label: "Histórias", hash: "historias" },
   { label: "Contato", hash: "contato" },
 ];
