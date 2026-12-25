@@ -1,3 +1,5 @@
+import { Link } from "@tanstack/react-router";
+
 export function Footer() {
   const year = new Date().getFullYear();
   return (
@@ -16,10 +18,13 @@ export function Footer() {
             Navegar
           </div>
           <ul className="mt-4 space-y-2 text-sm text-foreground">
-            <li><a href="#problema" className="hover:underline">Brand Gap</a></li>
-            <li><a href="#repertorio" className="hover:underline">Projetos</a></li>
-            <li><a href="#servicos" className="hover:underline">Serviços</a></li>
-            <li><a href="#ciclo" className="hover:underline">Ciclo de Marca</a></li>
+            {/* Atalhos para seções da home: pelo roteador (to="/" + hash) funcionam a partir de qualquer página. */}
+            <li><Link to="/" hash="problema" className="hover:underline">Brand Gap</Link></li>
+            <li><Link to="/" hash="repertorio" className="hover:underline">Projetos</Link></li>
+            <li><Link to="/" hash="servicos" className="hover:underline">Serviços</Link></li>
+            <li><Link to="/" hash="ciclo" className="hover:underline">Ciclo de Marca</Link></li>
+            <li><Link to="/audiovisual" className="hover:underline">Estúdio</Link></li>
+            <li><Link to="/rotulos-e-embalagens" className="hover:underline">Rótulos e Embalagens</Link></li>
           </ul>
         </div>
 

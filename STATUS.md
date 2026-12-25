@@ -335,6 +335,12 @@ proposta aprovada antes do código (prévia: https://mam-hero-previa.vercel.app)
   **Barra do topo (computador), versão final de 25/12:** A MAM · Brand Gap · Branding · Rebranding + hambúrguer.
   Ciclo, Estúdio e Rótulos e Embalagens saíram da barra a pedido dele e continuam no menu aberto (Serviços).
   O Brand Gap leva à seção da home (`#problema`) até a LP existir.
+  **Rodapé · Navegar:** Brand Gap · Projetos · Serviços · Ciclo de Marca · Estúdio (`/audiovisual`) · Rótulos e
+  Embalagens. Os quatro primeiros são seções da home e agora vão pelo roteador (`<Link to="/" hash="…">`), então
+  funcionam de qualquer página (antes eram `#…` soltos e só funcionavam na home). Atenção: abrir a home já com
+  `#seção` no endereço (carga completa) NÃO rola até a seção — nem em produção; só a navegação interna rola.
+  ✅ **HOME APROVADA pelo Michel em 25/12/2026** ("agora sim temos uma home correta, aprovado"), no estado do
+  commit local desta data. Ainda NÃO publicada: falta decidir o que fazer com a moldura vazia do vídeo.
 
 ## Rótulos e Embalagens — `/rotulos-e-embalagens` + `/admin/galeria`
 
