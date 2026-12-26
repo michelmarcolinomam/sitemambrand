@@ -13,7 +13,7 @@ import { useEffect, type ReactNode } from "react";
 import appCss from "../styles.css?url";
 import { Toaster } from "@/components/ui/sonner";
 import { SITE_URL, SITE_NAME, OG_IMAGE, canonical, structuredDataJson } from "@/lib/seo";
-import { GTAG_SRC, GTAG_BOOTSTRAP, META_PIXEL_BOOTSTRAP, captureOrigin } from "@/lib/tracking";
+import { GTAG_SRC, GTAG_BOOTSTRAP, META_PIXEL_BOOTSTRAP, captureOrigin, listenWhatsAppClicks } from "@/lib/tracking";
 
 function NotFoundComponent() {
   return (
@@ -171,6 +171,9 @@ function RootComponent() {
   useEffect(() => {
     captureOrigin();
   }, []);
+
+  // Mede o clique nos links de WhatsApp de todas as páginas.
+  useEffect(() => listenWhatsAppClicks(), []);
 
   return (
     <QueryClientProvider client={queryClient}>

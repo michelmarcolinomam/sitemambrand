@@ -36,20 +36,50 @@ declare global {
   interface Window {
     dataLayer?: unknown[];
     gtag?: (...args: unknown[]) => void;
+    fbq?: (...args: unknown[]) => void;
   }
 }
 
 /**
- * Dispara o evento de conversão `generate_lead`.
+ * Dispara a conversão de formulário: `generate_lead` no GA4/Google Ads e `Lead` no Pixel do Meta.
  * Chamar SOMENTE no sucesso real do envio (nunca no clique do botão).
- * Guard de window/gtag evita erro em SSR e quando bloqueador remove o gtag.
+ * Guard de window/gtag/fbq evita erro em SSR e quando bloqueador remove as tags.
  */
 export function trackLead(label: string): void {
-  if (typeof window === "undefined" || typeof window.gtag !== "function") return;
-  window.gtag("event", "generate_lead", {
-    event_category: "formulario",
-    event_label: label,
-  });
+  if (typeof window === "undefined") return;
+  if (typeof window.gtag === "function") {
+    window.gtag("event", "generate_lead", {
+      event_category: "formulario",
+      event_label: label,
+    });
+  }
+  if (typeof window.fbq === "function") {
+    window.fbq("track", "Lead", { content_name: label });
+  }
+}
+
+/**
+ * Mede o clique em qualquer link de WhatsApp do site: `whatsapp_click` no GA4 e `Contact` no Pixel.
+ * Um único ouvinte no documento cobre rodapé, botões e links de todas as páginas.
+ * Devolve a função que remove o ouvinte.
+ */
+export function listenWhatsAppClicks(): () => void {
+  if (typeof document === "undefined") return () => {};
+  const onClick = (event: MouseEvent) => {
+    const target = event.target;
+    if (!(target instanceof Element)) return;
+    const link = target.closest('a[href*="wa.me/"], a[href*="api.whatsapp.com"]');
+    if (!link) return;
+    const page = window.location.pathname;
+    if (typeof window.gtag === "function") {
+      window.gtag("event", "whatsapp_click", { event_category: "contato", event_label: page });
+    }
+    if (typeof window.fbq === "function") {
+      window.fbq("track", "Contact", { content_name: page });
+    }
+  };
+  document.addEventListener("click", onClick, true);
+  return () => document.removeEventListener("click", onClick, true);
 }
 
 /* ————————————————————————————————————————————————
