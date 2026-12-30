@@ -11,6 +11,8 @@
     { "source": "/internegocios-diagnostico", "destination": "https://internegocios-diagnostico-previa.vercel.app/" },
     { "source": "/internegocios-diagnostico/:path*", "destination": "https://internegocios-diagnostico-previa.vercel.app/:path*" },
     { "source": "/internegocios-leitura", "destination": "https://internegocios-leitura-previa.vercel.app/" },
-    { "source": "/internegocios-leitura/:path*", "destination": "https://internegocios-leitura-previa.vercel.app/:path*" }
+    { "source": "/internegocios-leitura/:path*", "destination": "https://internegocios-leitura-previa.vercel.app/:path*" },
+    { "source": "/internegocios-proposta", "destination": "https://internegocios-proposta-previa.vercel.app/" },
+    { "source": "/internegocios-proposta/:path*", "destination": "https://internegocios-proposta-previa.vercel.app/:path*" }
   ]
 }
